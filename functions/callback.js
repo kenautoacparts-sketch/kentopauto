@@ -24,17 +24,47 @@ function getCookie(request, name) {
 
 function popupPage(message) {
   // message is already a JSON string like {"token":"...","provider":"github"}
+  //
+  // Decap CMS expects a two-way handshake:
+  //   1. the popup posts "authorizing:github" to the opener
+  //   2. the opener answers with a message
+  //   3. the popup then posts "authorization:github:success:<json>" back, using
+  //      the origin of that answer
+  // A blind first post (what this file used to do) is ignored by the CMS.
+  let obj;
+  try { obj = JSON.parse(message); } catch (e) { obj = { token: String(message), provider: 'github' }; }
+  const payload = JSON.stringify(obj).replace(/</g, '\\u003c');
+
   const html = `<!doctype html>
 <html><head><meta charset="utf-8"><title>KenTop CMS sign-in</title></head>
 <body>
 <p style="font-family:system-ui,sans-serif;padding:24px">Signing you in… you can close this window if it does not close itself.</p>
 <script>
 (function () {
-  var message = "authorization:github:success:" + ${JSON.stringify(message)};
-  try {
-    if (window.opener) window.opener.postMessage(message, "*");
-  } catch (e) {}
-  window.close();
+  var content = ${payload};
+  var sent = false;
+
+  function send(targetOrigin) {
+    if (sent) return;
+    sent = true;
+    try {
+      window.opener.postMessage('authorization:github:success:' + JSON.stringify(content), targetOrigin);
+    } catch (e) {}
+    window.removeEventListener('message', receiveMessage, false);
+    setTimeout(function () { window.close(); }, 600);
+  }
+
+  function receiveMessage(e) {
+    // the opener acknowledged "authorizing:github" — reply with the token to its origin
+    send(e.origin || '*');
+  }
+
+  if (window.opener) {
+    window.addEventListener('message', receiveMessage, false);
+    window.opener.postMessage('authorizing:github', '*');
+    // fallback: if the CMS never answers the handshake, send anyway after a moment
+    setTimeout(function () { send('*'); }, 1800);
+  }
 })();
 </script>
 </body></html>`;
@@ -47,7 +77,15 @@ function popupPage(message) {
 function errorPage(text) {
   const html = `<!doctype html>
 <html><head><meta charset="utf-8"><title>KenTop CMS sign-in error</title></head>
-<body><p style="font-family:system-ui,sans-serif;padding:24px">${text}</p></body></html>`;
+<body><p style="font-family:system-ui,sans-serif;padding:24px">${text}</p>
+<script>
+(function () {
+  try {
+    if (window.opener) window.opener.postMessage('authorization:github:error:' + JSON.stringify({ message: ${JSON.stringify(text)} }), '*');
+  } catch (e) {}
+})();
+</script>
+</body></html>`;
   return new Response(html, {
     status: 400,
     headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' },
