@@ -782,6 +782,28 @@
 
       submitBtn.disabled = true;
       submitBtn.style.opacity = '.75';
+
+      /* keep a copy of the lead on the server before handing off to WhatsApp,
+         so an abandoned chat still reaches the sales inbox */
+      try {
+        fetch('/api/inquiry', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            type: 'quote',
+            name: data.name,
+            company: data.company,
+            email: data.email,
+            whatsapp: data.whatsapp,
+            message: data.message,
+            page: location.pathname,
+            referrer: document.referrer,
+            utm: location.search.replace(/^\?/, '')
+          }),
+          keepalive: true
+        }).catch(function () {});
+      } catch (e) {}
+
       success.hidden = false;
       window.open(waURL, '_blank', 'noopener');
       form.reset();
