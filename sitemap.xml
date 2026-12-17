@@ -3734,6 +3734,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://www.kentopauto.com/blog/test/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.kentopauto.com/blog/12v-24v-compressor-voltage-guide/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
