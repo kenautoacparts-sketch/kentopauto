@@ -2,7 +2,7 @@
 # GitHub backend. Edit the `repo:` line below (owner/reponame) after the repo exists.
 backend:
   name: github
-  repo: GITHUB_OWNER/GITHUB_REPO          # <-- fill in: your GitHub username/repository
+  repo: kenautoacparts-sketch/kentopauto
   branch: main
   base_url: https://www.kentopauto.com
   auth_endpoint: auth
