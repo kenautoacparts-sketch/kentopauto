@@ -1,0 +1,17 @@
+# local / editor noise
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# cloudflare / wrangler
+.wrangler/
+.dev.vars
+.wrangler.toml
+
+# keep generated blog/site files in git (they are served by Pages).
+# these are local preview/screenshot artefacts only
+build/_shot_*.png

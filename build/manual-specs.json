@@ -1,0 +1,165 @@
+{
+  "_readme": "人工填写的产品卡数值。这里写的值优先级最高，会覆盖 spec-data.json / productData 自动取到的值。重跑 build-catalogue.js 或 build.js 不会丢失。键 = 卡片 data-pid，值 = { 参数抬头: 数值 }。留空字符串 \"\" 表示强制清空该格。改完执行：node build/card-specs.js && node build/build-catalogue.js && node build/build.js",
+  "evap-g23": {
+    "Air flow": "400 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "evap-bc868": {
+    "Air flow": "600 CFM",
+    "Cooling": "10,200 BTU / 3.0 kW"
+  },
+  "evap-zl530": {
+    "Air flow": "390 CFM",
+    "Cooling": "8,500 BTU / 2.5 kW"
+  },
+  "evap-zl326": {
+    "Air flow": "450 CFM",
+    "Cooling": "10,200 BTU / 3.0 kW"
+  },
+  "evap-heatwave003": {
+    "Cooling": "9,500 BTU / 2.8 kW"
+  },
+  "evap-480-4hole": {
+    "Air flow": "200 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "evap-202": {
+    "Air flow": "180 CFM",
+    "Cooling": "6,800 BTU / 2.0 kW"
+  },
+  "evap-223pw": {
+    "Air flow": "390 CFM",
+    "Cooling": "8,800 BTU / 2.6 kW"
+  },
+  "evap-223l": {
+    "Air flow": "390 CFM",
+    "Cooling": "8,800 BTU / 2.6 kW"
+  },
+  "evap-226l": {
+    "Air flow": "610 CFM",
+    "Cooling": "8,800 BTU / 2.6 kW"
+  },
+  "evap-228l": {
+    "Air flow": "390 CFM",
+    "Cooling": "8,800 BTU / 2.6 kW"
+  },
+  "evap-404s": {
+    "Air flow": "180 CFM",
+    "Cooling": "6,800 BTU / 2.0 kW"
+  },
+  "evap-405": {
+    "Air flow": "200 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "evap-406": {
+    "Air flow": "200 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "evap-407": {
+    "Air flow": "200 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "evap-432": {
+    "Air flow": "180 CFM",
+    "Cooling": "6,800 BTU / 2.0 kW"
+  },
+  "evap-440": {
+    "Air flow": "180 CFM",
+    "Cooling": "6,800 BTU / 2.0 kW"
+  },
+  "evap-trio": {
+    "Air flow": "200 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "evap-480-4": {
+    "Air flow": "200 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "evap-480-4tc": {
+    "Air flow": "200 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "evap-480-5": {
+    "Air flow": "200 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "evap-480-5tc": {
+    "Air flow": "200 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "evap-500": {
+    "Air flow": "280 CFM",
+    "Cooling": "8,200 BTU / 2.4 kW"
+  },
+  "evap-5002": {
+    "Cooling": "9,500 BTU / 2.8 kW"
+  },
+  "evap-505": {
+    "Air flow": "220 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "evap-506": {
+    "Air flow": "220 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "evap-600tc": {
+    "Cooling": "8,200 BTU / 2.4 kW"
+  },
+  "evap-600": {
+    "Cooling": "8,200 BTU / 2.4 kW"
+  },
+  "evap-6002": {
+    "Cooling": "9,500 BTU / 2.8 kW"
+  },
+  "evap-700": {
+    "Air flow": "281 CFM",
+    "Cooling": "8,200 BTU / 2.4 kW"
+  },
+  "evap-848l": {
+    "Air flow": "610 CFM",
+    "Cooling": "10,200 BTU / 3.0 kW"
+  },
+  "evap-849s": {
+    "Air flow": "910 CFM",
+    "Cooling": "11,200 BTU / 3.3 kW"
+  },
+  "evap-a3": {
+    "Air flow": "220 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "pac-12-split": {
+    "Air flow": "420 CFM",
+    "Cooling": "8,000 BTU / 2.3 kW"
+  },
+  "pac-12-underbunk": {
+    "Air flow": "420 CFM",
+    "Cooling": "8,000 BTU / 2.3 kW"
+  },
+  "pac-24-8outlet": {
+    "Air flow": "450 CFM",
+    "Cooling": "9,000 BTU / 2.6 kW"
+  },
+  "pac-24-split": {
+    "Cooling": "9,000 BTU / 2.6 kW"
+  },
+  "pac-404-kit": {
+    "Air flow": "180 CFM",
+    "Cooling": "6,800 BTU / 2.0 kW"
+  },
+  "pac-480-kit": {
+    "Air flow": "200 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  },
+  "pac-848-kit": {
+    "Air flow": "610 CFM",
+    "Cooling": "10,200 BTU / 3.0 kW"
+  },
+  "pac-868-kit": {
+    "Air flow": "600 CFM",
+    "Cooling": "10,200 BTU / 3.0 kW"
+  },
+  "pac-backpack-4-kit": {
+    "Air flow": "200 CFM",
+    "Cooling": "7,500 BTU / 2.2 kW"
+  }
+}

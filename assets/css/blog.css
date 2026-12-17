@@ -1,0 +1,49 @@
+/* Blog-only typography on top of style.css / inner.css.
+   The site resets list-style to none; markdown bodies need bullets and numbers back. */
+
+.prose h2{margin-top:34px}
+.prose h3{margin-top:26px}
+.prose h4{margin-top:22px}
+
+.prose ul,.prose ol{
+  margin:18px 0 0;
+  padding-left:22px;
+  display:block;
+}
+.prose ul{list-style:disc}
+.prose ol{list-style:decimal}
+.prose li{
+  color:var(--ink-soft);
+  font-size:.98rem;
+  line-height:1.65;
+  margin-bottom:8px;
+}
+.prose li::marker{color:var(--orange);font-weight:700}
+.prose li strong{color:var(--ink)}
+
+.prose blockquote{
+  margin:22px 0;
+  padding:14px 18px;
+  border-left:3px solid var(--orange);
+  background:var(--grey-50);
+  border-radius:0 var(--radius) var(--radius) 0;
+}
+.prose blockquote p{font-style:italic;color:var(--ink-soft);margin-bottom:0}
+
+.prose img{max-width:100%;height:auto;border-radius:10px}
+
+.prose a{color:var(--orange);text-decoration:underline;text-underline-offset:3px}
+.prose a:hover{color:var(--navy)}
+
+.prose .btn-primary,
+.prose a.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  margin-top:10px;padding:12px 22px;
+  border-radius:var(--radius);
+  background:var(--orange);color:#fff;
+  font-weight:700;text-decoration:none;
+  border:0;
+}
+.prose a.btn:hover{color:#fff;filter:brightness(1.05)}
+
+.blog-meta{font-variant-numeric:tabular-nums}

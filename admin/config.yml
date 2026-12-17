@@ -1,0 +1,51 @@
+# Decap CMS configuration — KenTop Auto Air Conditioning
+# GitHub backend. Edit the `repo:` line below (owner/reponame) after the repo exists.
+backend:
+  name: github
+  repo: GITHUB_OWNER/GITHUB_REPO          # <-- fill in: your GitHub username/repository
+  branch: main
+  base_url: https://www.kentopauto.com
+  auth_endpoint: auth
+  commit_messages:
+    create: "Post: create {{collection}} - {{slug}}"
+    update: "Post: update {{collection}} - {{slug}}"
+    delete: "Post: delete {{collection}} - {{slug}}"
+    uploadMedia: "Media: upload {{path}}"
+    deleteMedia: "Media: delete {{path}}"
+
+site_url: https://www.kentopauto.com
+display_url: https://www.kentopauto.com
+logo_url: https://www.kentopauto.com/assets/img/kentop-logo.png
+publish_mode: simple
+
+# where editor-uploaded images go in the repo
+media_folder: "assets/img/blog"
+public_folder: "/assets/img/blog"
+
+collections:
+  - name: blog
+    label: Blog posts
+    label_singular: Blog post
+    description: Articles for the /blog/ section
+    folder: content/blog
+    create: true
+    delete: true
+    slug: "{{fields.title}}"
+    identifier_field: title
+    extension: md
+    format: frontmatter
+    sortable_fields: [date, title]
+    summary: "{{title}} — {{date}}"
+    fields:
+      - { name: title, label: Title, widget: string, required: true }
+      - { name: date, label: Publish date, widget: datetime,
+          date_format: "YYYY-MM-DD", time_format: false, required: true }
+      - { name: updated, label: Last updated (optional), widget: datetime,
+          date_format: "YYYY-MM-DD", time_format: false, required: false }
+      - { name: description, label: Description (SEO), widget: text, required: true }
+      - { name: excerpt, label: Excerpt — shown on cards and in the article header, widget: text, required: false }
+      - { name: cover_image, label: Cover image, widget: image, required: false,
+          hint: "Upload an image here and it lands in assets/img/blog/." }
+      - { name: cover_alt, label: Cover image alt text, widget: string, required: false }
+      - { name: tags, label: Tags, widget: list, required: false, default: [] }
+      - { name: body, label: Body (Markdown), widget: markdown, required: true }

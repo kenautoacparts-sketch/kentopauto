@@ -1,0 +1,1627 @@
+[
+ {
+  "file": "condenser-foton-auman.jpg",
+  "border_white": 0.0,
+  "white_frac": 0.003
+ },
+ {
+  "file": "pac-backpack-4-kit.jpg",
+  "border_white": 0.986,
+  "white_frac": 0.498
+ },
+ {
+  "file": "5h09.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.565
+ },
+ {
+  "file": "5h14.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.696
+ },
+ {
+  "file": "cd-1800.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.812
+ },
+ {
+  "file": "cd-2400.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.665
+ },
+ {
+  "file": "cd-3000.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.629
+ },
+ {
+  "file": "cd-fan-24.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.734
+ },
+ {
+  "file": "cd-pf-300.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.795
+ },
+ {
+  "file": "cd-roof-1.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.573
+ },
+ {
+  "file": "cd-serp.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.571
+ },
+ {
+  "file": "cd-van-12.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.543
+ },
+ {
+  "file": "cl-24v.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.732
+ },
+ {
+  "file": "compressor-ashok-leyland-boss.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.483
+ },
+ {
+  "file": "compressor-ashok-leyland-captain.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.685
+ },
+ {
+  "file": "compressor-ashok-leyland-partner.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.561
+ },
+ {
+  "file": "compressor-bmw-3-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.721
+ },
+ {
+  "file": "compressor-bmw-5-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.615
+ },
+ {
+  "file": "compressor-bmw-x5.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.619
+ },
+ {
+  "file": "compressor-byd-atto-3.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.819
+ },
+ {
+  "file": "compressor-byd-han.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.656
+ },
+ {
+  "file": "compressor-byd-seal.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.628
+ },
+ {
+  "file": "compressor-chevrolet-captiva.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.84
+ },
+ {
+  "file": "compressor-chevrolet-malibu.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.575
+ },
+ {
+  "file": "compressor-chevrolet-tahoe.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.542
+ },
+ {
+  "file": "compressor-daf-cf.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.654
+ },
+ {
+  "file": "compressor-daf-lf.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.647
+ },
+ {
+  "file": "compressor-daf-xf.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.654
+ },
+ {
+  "file": "compressor-ford-edge.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.677
+ },
+ {
+  "file": "compressor-ford-explorer.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.672
+ },
+ {
+  "file": "compressor-ford-f-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.657
+ },
+ {
+  "file": "compressor-ford-mustang.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.629
+ },
+ {
+  "file": "compressor-ford-ranger.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.657
+ },
+ {
+  "file": "compressor-ford-territory.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.726
+ },
+ {
+  "file": "compressor-ford-transit.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.558
+ },
+ {
+  "file": "compressor-foton-auman.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.599
+ },
+ {
+  "file": "compressor-foton-aumark.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.655
+ },
+ {
+  "file": "compressor-geely-coolray.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.579
+ },
+ {
+  "file": "compressor-geely-emgrand.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.797
+ },
+ {
+  "file": "compressor-geely-monjaro.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.686
+ },
+ {
+  "file": "compressor-honda-accord.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.648
+ },
+ {
+  "file": "compressor-honda-civic.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.724
+ },
+ {
+  "file": "compressor-honda-cr-v.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.692
+ },
+ {
+  "file": "compressor-hyundai-accent.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.657
+ },
+ {
+  "file": "compressor-hyundai-elantra.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.635
+ },
+ {
+  "file": "compressor-hyundai-h-1-staria.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.665
+ },
+ {
+  "file": "compressor-hyundai-h100-porter.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.661
+ },
+ {
+  "file": "compressor-hyundai-mighty.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.629
+ },
+ {
+  "file": "compressor-hyundai-sonata.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.611
+ },
+ {
+  "file": "compressor-hyundai-tucson.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.738
+ },
+ {
+  "file": "compressor-isuzu-f-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.649
+ },
+ {
+  "file": "compressor-isuzu-n-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.614
+ },
+ {
+  "file": "compressor-isuzu-npr-nqr.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.696
+ },
+ {
+  "file": "compressor-iveco-daily.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.688
+ },
+ {
+  "file": "compressor-iveco-eurocargo.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.721
+ },
+ {
+  "file": "compressor-iveco-s-way.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.538
+ },
+ {
+  "file": "compressor-jetour-dashing.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.668
+ },
+ {
+  "file": "compressor-jetour-t2.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.637
+ },
+ {
+  "file": "compressor-jetour-x70.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.654
+ },
+ {
+  "file": "compressor-kia-k3.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.668
+ },
+ {
+  "file": "compressor-kia-k5.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.433
+ },
+ {
+  "file": "compressor-kia-sorento.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.671
+ },
+ {
+  "file": "compressor-kia-sportage.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.527
+ },
+ {
+  "file": "compressor-man-tgm.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.573
+ },
+ {
+  "file": "compressor-man-tgs.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.699
+ },
+ {
+  "file": "compressor-man-tgx.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.699
+ },
+ {
+  "file": "compressor-mercedes-benz-c-class.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.685
+ },
+ {
+  "file": "compressor-mercedes-benz-e-class.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.756
+ },
+ {
+  "file": "compressor-mercedes-benz-gle.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.615
+ },
+ {
+  "file": "compressor-mercedes-benz-trucks-actros.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.751
+ },
+ {
+  "file": "compressor-mercedes-benz-trucks-atego.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.676
+ },
+ {
+  "file": "compressor-mg-mg-gt.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.581
+ },
+ {
+  "file": "compressor-mg-mg5.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.525
+ },
+ {
+  "file": "compressor-mg-zs.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.607
+ },
+ {
+  "file": "compressor-mitsubishi-attrage.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.682
+ },
+ {
+  "file": "compressor-mitsubishi-fuso-canter.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.685
+ },
+ {
+  "file": "compressor-mitsubishi-fuso-fighter.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.645
+ },
+ {
+  "file": "compressor-mitsubishi-l300.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.627
+ },
+ {
+  "file": "compressor-mitsubishi-lancer.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.808
+ },
+ {
+  "file": "compressor-mitsubishi-outlander.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.739
+ },
+ {
+  "file": "compressor-mitsubishi-pajero.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.647
+ },
+ {
+  "file": "compressor-nissan-altima.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.722
+ },
+ {
+  "file": "compressor-nissan-cabstar.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.576
+ },
+ {
+  "file": "compressor-nissan-navara.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.606
+ },
+ {
+  "file": "compressor-nissan-patrol.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.563
+ },
+ {
+  "file": "compressor-nissan-sunny.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.556
+ },
+ {
+  "file": "compressor-nissan-urvan.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.532
+ },
+ {
+  "file": "compressor-nissan-x-trail.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.508
+ },
+ {
+  "file": "compressor-scania-g-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.628
+ },
+ {
+  "file": "compressor-scania-p-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.704
+ },
+ {
+  "file": "compressor-scania-r-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.527
+ },
+ {
+  "file": "compressor-shacman-delong-f3000.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.584
+ },
+ {
+  "file": "compressor-shacman-delong-m3000.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.725
+ },
+ {
+  "file": "compressor-shacman-delong-x3000.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.592
+ },
+ {
+  "file": "compressor-sinotruk-howo-a7.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.645
+ },
+ {
+  "file": "compressor-sinotruk-howo.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.725
+ },
+ {
+  "file": "compressor-tata-motors-lpt.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.561
+ },
+ {
+  "file": "compressor-tata-motors-prima.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.625
+ },
+ {
+  "file": "compressor-toyota-camry.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.372
+ },
+ {
+  "file": "compressor-toyota-coaster.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.648
+ },
+ {
+  "file": "compressor-toyota-corolla.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.582
+ },
+ {
+  "file": "compressor-toyota-dyna.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.682
+ },
+ {
+  "file": "compressor-toyota-hiace.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.548
+ },
+ {
+  "file": "compressor-toyota-hilux.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.713
+ },
+ {
+  "file": "compressor-toyota-land-cruiser.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.581
+ },
+ {
+  "file": "compressor-toyota-prado.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.731
+ },
+ {
+  "file": "compressor-toyota-yaris.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.652
+ },
+ {
+  "file": "compressor-volvo-trucks-fh.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.61
+ },
+ {
+  "file": "compressor-volvo-trucks-fm.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.566
+ },
+ {
+  "file": "compressor-volvo-trucks-fmx.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.578
+ },
+ {
+  "file": "condenser-ashok-leyland-boss.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.645
+ },
+ {
+  "file": "condenser-ashok-leyland-captain.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.468
+ },
+ {
+  "file": "condenser-bmw-3-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.435
+ },
+ {
+  "file": "condenser-bmw-5-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.629
+ },
+ {
+  "file": "condenser-bmw-x5.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.536
+ },
+ {
+  "file": "condenser-byd-atto-3.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.688
+ },
+ {
+  "file": "condenser-byd-han.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.392
+ },
+ {
+  "file": "condenser-byd-seal.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.641
+ },
+ {
+  "file": "condenser-chevrolet-captiva.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.501
+ },
+ {
+  "file": "condenser-chevrolet-malibu.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.429
+ },
+ {
+  "file": "condenser-chevrolet-tahoe.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.537
+ },
+ {
+  "file": "condenser-daf-cf.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.666
+ },
+ {
+  "file": "condenser-daf-lf.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.504
+ },
+ {
+  "file": "condenser-daf-xf.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.774
+ },
+ {
+  "file": "condenser-ford-edge.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.373
+ },
+ {
+  "file": "condenser-ford-explorer.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.469
+ },
+ {
+  "file": "condenser-ford-f-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.654
+ },
+ {
+  "file": "condenser-ford-mustang.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.374
+ },
+ {
+  "file": "condenser-ford-ranger.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.55
+ },
+ {
+  "file": "condenser-ford-territory.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.477
+ },
+ {
+  "file": "condenser-ford-transit.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.576
+ },
+ {
+  "file": "condenser-foton-aumark.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.697
+ },
+ {
+  "file": "condenser-geely-coolray.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.828
+ },
+ {
+  "file": "condenser-geely-emgrand.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.567
+ },
+ {
+  "file": "condenser-geely-monjaro.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.475
+ },
+ {
+  "file": "condenser-honda-accord.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.618
+ },
+ {
+  "file": "condenser-honda-civic.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.377
+ },
+ {
+  "file": "condenser-honda-cr-v.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.458
+ },
+ {
+  "file": "condenser-hyundai-accent.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.428
+ },
+ {
+  "file": "condenser-hyundai-elantra.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.475
+ },
+ {
+  "file": "condenser-hyundai-h-1-staria.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.829
+ },
+ {
+  "file": "condenser-hyundai-h100-porter.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.776
+ },
+ {
+  "file": "condenser-hyundai-mighty.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.532
+ },
+ {
+  "file": "condenser-hyundai-sonata.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.562
+ },
+ {
+  "file": "condenser-hyundai-tucson.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.512
+ },
+ {
+  "file": "condenser-isuzu-f-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.708
+ },
+ {
+  "file": "condenser-isuzu-n-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.571
+ },
+ {
+  "file": "condenser-isuzu-npr-nqr.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.536
+ },
+ {
+  "file": "condenser-iveco-daily.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.578
+ },
+ {
+  "file": "condenser-iveco-eurocargo.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.449
+ },
+ {
+  "file": "condenser-iveco-s-way.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.497
+ },
+ {
+  "file": "condenser-jetour-dashing.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.573
+ },
+ {
+  "file": "condenser-jetour-t2.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.698
+ },
+ {
+  "file": "condenser-jetour-x70.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.601
+ },
+ {
+  "file": "condenser-kia-k3.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.443
+ },
+ {
+  "file": "condenser-kia-k5.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.668
+ },
+ {
+  "file": "condenser-kia-sorento.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.448
+ },
+ {
+  "file": "condenser-kia-sportage.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.514
+ },
+ {
+  "file": "condenser-man-tgm.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.805
+ },
+ {
+  "file": "condenser-man-tgs.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.549
+ },
+ {
+  "file": "condenser-man-tgx.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.553
+ },
+ {
+  "file": "condenser-mercedes-benz-c-class.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.68
+ },
+ {
+  "file": "condenser-mercedes-benz-e-class.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.667
+ },
+ {
+  "file": "condenser-mercedes-benz-gle.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.525
+ },
+ {
+  "file": "condenser-mercedes-benz-trucks-actros.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.704
+ },
+ {
+  "file": "condenser-mercedes-benz-trucks-atego.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.562
+ },
+ {
+  "file": "condenser-mg-mg-gt.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.493
+ },
+ {
+  "file": "condenser-mg-mg5.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.65
+ },
+ {
+  "file": "condenser-mg-zs.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.574
+ },
+ {
+  "file": "condenser-mitsubishi-attrage.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.467
+ },
+ {
+  "file": "condenser-mitsubishi-fuso-canter.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.493
+ },
+ {
+  "file": "condenser-mitsubishi-fuso-fighter.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.544
+ },
+ {
+  "file": "condenser-mitsubishi-l300.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.527
+ },
+ {
+  "file": "condenser-mitsubishi-lancer.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.508
+ },
+ {
+  "file": "condenser-mitsubishi-outlander.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.486
+ },
+ {
+  "file": "condenser-mitsubishi-pajero.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.557
+ },
+ {
+  "file": "condenser-nissan-altima.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.611
+ },
+ {
+  "file": "condenser-nissan-cabstar.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.567
+ },
+ {
+  "file": "condenser-nissan-navara.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.619
+ },
+ {
+  "file": "condenser-nissan-patrol.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.58
+ },
+ {
+  "file": "condenser-nissan-sunny.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.494
+ },
+ {
+  "file": "condenser-nissan-urvan.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.401
+ },
+ {
+  "file": "condenser-nissan-x-trail.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.424
+ },
+ {
+  "file": "condenser-scania-g-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.632
+ },
+ {
+  "file": "condenser-scania-p-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.857
+ },
+ {
+  "file": "condenser-scania-r-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.467
+ },
+ {
+  "file": "condenser-shacman-delong-f3000.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.602
+ },
+ {
+  "file": "condenser-shacman-delong-m3000.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.513
+ },
+ {
+  "file": "condenser-shacman-delong-x3000.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.673
+ },
+ {
+  "file": "condenser-sinotruk-howo-a7.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.48
+ },
+ {
+  "file": "condenser-sinotruk-howo.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.489
+ },
+ {
+  "file": "condenser-tata-motors-lpt.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.577
+ },
+ {
+  "file": "condenser-tata-motors-prima.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.713
+ },
+ {
+  "file": "condenser-toyota-camry.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.577
+ },
+ {
+  "file": "condenser-toyota-coaster.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.833
+ },
+ {
+  "file": "condenser-toyota-corolla.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.435
+ },
+ {
+  "file": "condenser-toyota-dyna.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.675
+ },
+ {
+  "file": "condenser-toyota-hiace.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.611
+ },
+ {
+  "file": "condenser-toyota-hilux.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.523
+ },
+ {
+  "file": "condenser-toyota-land-cruiser.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.397
+ },
+ {
+  "file": "condenser-toyota-prado.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.409
+ },
+ {
+  "file": "condenser-toyota-yaris.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.56
+ },
+ {
+  "file": "condenser-volvo-trucks-fh.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.577
+ },
+ {
+  "file": "condenser-volvo-trucks-fm.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.846
+ },
+ {
+  "file": "condenser-volvo-trucks-fmx.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.479
+ },
+ {
+  "file": "evaporator-ashok-leyland-boss.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.576
+ },
+ {
+  "file": "evaporator-ashok-leyland-captain.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.45
+ },
+ {
+  "file": "evaporator-ashok-leyland-partner.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.565
+ },
+ {
+  "file": "evaporator-bmw-3-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.592
+ },
+ {
+  "file": "evaporator-bmw-5-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.767
+ },
+ {
+  "file": "evaporator-bmw-x5.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.649
+ },
+ {
+  "file": "evaporator-byd-atto-3.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.703
+ },
+ {
+  "file": "evaporator-byd-han.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.668
+ },
+ {
+  "file": "evaporator-byd-seal.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.777
+ },
+ {
+  "file": "evaporator-chevrolet-captiva.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.693
+ },
+ {
+  "file": "evaporator-chevrolet-malibu.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.61
+ },
+ {
+  "file": "evaporator-chevrolet-tahoe.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.528
+ },
+ {
+  "file": "evaporator-daf-cf.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.629
+ },
+ {
+  "file": "evaporator-daf-lf.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.746
+ },
+ {
+  "file": "evaporator-daf-xf.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.828
+ },
+ {
+  "file": "evaporator-ford-edge.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.627
+ },
+ {
+  "file": "evaporator-ford-explorer.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.731
+ },
+ {
+  "file": "evaporator-ford-f-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.732
+ },
+ {
+  "file": "evaporator-ford-mustang.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.68
+ },
+ {
+  "file": "evaporator-ford-ranger.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.85
+ },
+ {
+  "file": "evaporator-ford-territory.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.84
+ },
+ {
+  "file": "evaporator-ford-transit.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.808
+ },
+ {
+  "file": "evaporator-foton-auman.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.698
+ },
+ {
+  "file": "evaporator-foton-aumark.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.751
+ },
+ {
+  "file": "evaporator-geely-coolray.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.48
+ },
+ {
+  "file": "evaporator-geely-emgrand.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.649
+ },
+ {
+  "file": "evaporator-geely-monjaro.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.755
+ },
+ {
+  "file": "evaporator-honda-accord.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.782
+ },
+ {
+  "file": "evaporator-honda-civic.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.659
+ },
+ {
+  "file": "evaporator-honda-cr-v.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.653
+ },
+ {
+  "file": "evaporator-hyundai-accent.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.674
+ },
+ {
+  "file": "evaporator-hyundai-elantra.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.627
+ },
+ {
+  "file": "evaporator-hyundai-h-1-staria.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.523
+ },
+ {
+  "file": "evaporator-hyundai-h100-porter.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.766
+ },
+ {
+  "file": "evaporator-hyundai-mighty.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.675
+ },
+ {
+  "file": "evaporator-hyundai-sonata.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.653
+ },
+ {
+  "file": "evaporator-hyundai-tucson.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.724
+ },
+ {
+  "file": "evaporator-isuzu-f-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.614
+ },
+ {
+  "file": "evaporator-isuzu-n-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.585
+ },
+ {
+  "file": "evaporator-isuzu-npr-nqr.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.775
+ },
+ {
+  "file": "evaporator-iveco-daily.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.482
+ },
+ {
+  "file": "evaporator-iveco-eurocargo.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.644
+ },
+ {
+  "file": "evaporator-iveco-s-way.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.629
+ },
+ {
+  "file": "evaporator-jetour-dashing.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.537
+ },
+ {
+  "file": "evaporator-jetour-t2.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.608
+ },
+ {
+  "file": "evaporator-jetour-x70.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.616
+ },
+ {
+  "file": "evaporator-kia-k3.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.836
+ },
+ {
+  "file": "evaporator-kia-k5.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.606
+ },
+ {
+  "file": "evaporator-kia-sorento.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.601
+ },
+ {
+  "file": "evaporator-kia-sportage.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.564
+ },
+ {
+  "file": "evaporator-man-tgm.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.692
+ },
+ {
+  "file": "evaporator-man-tgs.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.845
+ },
+ {
+  "file": "evaporator-man-tgx.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.654
+ },
+ {
+  "file": "evaporator-mercedes-benz-c-class.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.619
+ },
+ {
+  "file": "evaporator-mercedes-benz-e-class.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.585
+ },
+ {
+  "file": "evaporator-mercedes-benz-gle.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.778
+ },
+ {
+  "file": "evaporator-mercedes-benz-trucks-actros.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.455
+ },
+ {
+  "file": "evaporator-mercedes-benz-trucks-atego.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.693
+ },
+ {
+  "file": "evaporator-mg-mg-gt.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.623
+ },
+ {
+  "file": "evaporator-mg-mg5.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.775
+ },
+ {
+  "file": "evaporator-mg-zs.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.794
+ },
+ {
+  "file": "evaporator-mitsubishi-attrage.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.729
+ },
+ {
+  "file": "evaporator-mitsubishi-fuso-canter.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.754
+ },
+ {
+  "file": "evaporator-mitsubishi-fuso-fighter.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.718
+ },
+ {
+  "file": "evaporator-mitsubishi-l300.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.715
+ },
+ {
+  "file": "evaporator-mitsubishi-lancer.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.612
+ },
+ {
+  "file": "evaporator-mitsubishi-outlander.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.705
+ },
+ {
+  "file": "evaporator-mitsubishi-pajero.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.585
+ },
+ {
+  "file": "evaporator-nissan-altima.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.697
+ },
+ {
+  "file": "evaporator-nissan-cabstar.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.672
+ },
+ {
+  "file": "evaporator-nissan-navara.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.691
+ },
+ {
+  "file": "evaporator-nissan-patrol.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.512
+ },
+ {
+  "file": "evaporator-nissan-sunny.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.596
+ },
+ {
+  "file": "evaporator-nissan-urvan.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.655
+ },
+ {
+  "file": "evaporator-nissan-x-trail.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.577
+ },
+ {
+  "file": "evaporator-scania-g-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.698
+ },
+ {
+  "file": "evaporator-scania-p-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.654
+ },
+ {
+  "file": "evaporator-scania-r-series.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.772
+ },
+ {
+  "file": "evaporator-shacman-delong-f3000.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.626
+ },
+ {
+  "file": "evaporator-shacman-delong-m3000.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.658
+ },
+ {
+  "file": "evaporator-shacman-delong-x3000.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.763
+ },
+ {
+  "file": "evaporator-sinotruk-howo-a7.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.546
+ },
+ {
+  "file": "evaporator-sinotruk-howo.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.837
+ },
+ {
+  "file": "evaporator-tata-motors-lpt.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.818
+ },
+ {
+  "file": "evaporator-tata-motors-prima.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.634
+ },
+ {
+  "file": "evaporator-toyota-camry.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.588
+ },
+ {
+  "file": "evaporator-toyota-coaster.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.541
+ },
+ {
+  "file": "evaporator-toyota-corolla.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.625
+ },
+ {
+  "file": "evaporator-toyota-dyna.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.468
+ },
+ {
+  "file": "evaporator-toyota-hiace.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.506
+ },
+ {
+  "file": "evaporator-toyota-hilux.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.53
+ },
+ {
+  "file": "evaporator-toyota-land-cruiser.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.708
+ },
+ {
+  "file": "evaporator-toyota-prado.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.841
+ },
+ {
+  "file": "evaporator-toyota-yaris.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.689
+ },
+ {
+  "file": "evaporator-volvo-trucks-fh.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.573
+ },
+ {
+  "file": "evaporator-volvo-trucks-fm.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.628
+ },
+ {
+  "file": "evaporator-volvo-trucks-fmx.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.584
+ },
+ {
+  "file": "kit-bus.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.616
+ },
+ {
+  "file": "kit-custom.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.591
+ },
+ {
+  "file": "kit-excavator.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.667
+ },
+ {
+  "file": "kit-howo-a7.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.586
+ },
+ {
+  "file": "kit-sitrak-c7h.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.546
+ },
+ {
+  "file": "kit-van-rooftop.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.683
+ },
+ {
+  "file": "pac-12-backpack-red.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.64
+ },
+ {
+  "file": "pac-12-roof.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.697
+ },
+ {
+  "file": "pac-12-split.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.652
+ },
+ {
+  "file": "pac-12-underbunk.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.53
+ },
+ {
+  "file": "pac-24-8-outlet.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.667
+ },
+ {
+  "file": "pac-24-backpack-red.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.723
+ },
+ {
+  "file": "pac-24-roof.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.791
+ },
+ {
+  "file": "pac-24-split.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.831
+ },
+ {
+  "file": "pac-404-kit.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.621
+ },
+ {
+  "file": "pac-480-kit.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.539
+ },
+ {
+  "file": "pac-848-kit.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.563
+ },
+ {
+  "file": "pac-868-kit.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.587
+ },
+ {
+  "file": "sd-508.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.47
+ },
+ {
+  "file": "sd-7h15.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.622
+ },
+ {
+  "file": "tm-16-electric.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.586
+ },
+ {
+  "file": "tm-21-electric.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.627
+ },
+ {
+  "file": "tm-31-electric.jpg",
+  "border_white": 1.0,
+  "white_frac": 0.729
+ }
+]

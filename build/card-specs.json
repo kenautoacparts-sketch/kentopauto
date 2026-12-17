@@ -1,0 +1,4086 @@
+{
+ "evap-g23": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "DC 24V"
+  ],
+  [
+   "Air flow",
+   "400 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-bc868": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V / 24V / 48V"
+  ],
+  [
+   "Air flow",
+   "600 CFM"
+  ],
+  [
+   "Cooling",
+   "10,200 BTU / 3.0 kW"
+  ]
+ ],
+ "evap-zl530": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V / 24V"
+  ],
+  [
+   "Air flow",
+   "390 CFM"
+  ],
+  [
+   "Cooling",
+   "8,500 BTU / 2.5 kW"
+  ]
+ ],
+ "evap-zl326": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V / 24V"
+  ],
+  [
+   "Air flow",
+   "450 CFM"
+  ],
+  [
+   "Cooling",
+   "10,200 BTU / 3.0 kW"
+  ]
+ ],
+ "evap-zl900": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V / 24V"
+  ],
+  [
+   "Air flow",
+   ""
+  ],
+  [
+   "Cooling",
+   ""
+  ]
+ ],
+ "evap-heatwave003": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V / 24V / 48V options"
+  ],
+  [
+   "Air flow",
+   ""
+  ],
+  [
+   "Cooling",
+   "9,500 BTU / 2.8 kW"
+  ]
+ ],
+ "evap-226l": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8.5A x 2"
+  ],
+  [
+   "Air flow",
+   "610 CFM"
+  ],
+  [
+   "Cooling",
+   "8,800 BTU / 2.6 kW"
+  ]
+ ],
+ "evap-228l": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8.5A x 2"
+  ],
+  [
+   "Air flow",
+   "390 CFM"
+  ],
+  [
+   "Cooling",
+   "8,800 BTU / 2.6 kW"
+  ]
+ ],
+ "evap-848l": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8.5A x 2"
+  ],
+  [
+   "Air flow",
+   "610 CFM"
+  ],
+  [
+   "Cooling",
+   "10,200 BTU / 3.0 kW"
+  ]
+ ],
+ "evap-849s": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8.5A x 3"
+  ],
+  [
+   "Air flow",
+   "910 CFM"
+  ],
+  [
+   "Cooling",
+   "11,200 BTU / 3.3 kW"
+  ]
+ ],
+ "evap-223l": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8.5A x 2"
+  ],
+  [
+   "Air flow",
+   "390 CFM"
+  ],
+  [
+   "Cooling",
+   "8,800 BTU / 2.6 kW"
+  ]
+ ],
+ "evap-223pw": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8.5A x 2"
+  ],
+  [
+   "Air flow",
+   "390 CFM"
+  ],
+  [
+   "Cooling",
+   "8,800 BTU / 2.6 kW"
+  ]
+ ],
+ "evap-202": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12/24V, 8/4A"
+  ],
+  [
+   "Air flow",
+   "180 CFM"
+  ],
+  [
+   "Cooling",
+   "6,800 BTU / 2.0 kW"
+  ]
+ ],
+ "evap-404s": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12/24V, 8/4A"
+  ],
+  [
+   "Air flow",
+   "180 CFM"
+  ],
+  [
+   "Cooling",
+   "6,800 BTU / 2.0 kW"
+  ]
+ ],
+ "evap-405": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "DC 12V, 8.5A"
+  ],
+  [
+   "Air flow",
+   "200 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-406": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "DC 12V, 8.5A"
+  ],
+  [
+   "Air flow",
+   "200 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-407": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "DC 12V/24V"
+  ],
+  [
+   "Air flow",
+   "200 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-432": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8A"
+  ],
+  [
+   "Air flow",
+   "180 CFM"
+  ],
+  [
+   "Cooling",
+   "6,800 BTU / 2.0 kW"
+  ]
+ ],
+ "evap-440": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8A"
+  ],
+  [
+   "Air flow",
+   "180 CFM"
+  ],
+  [
+   "Cooling",
+   "6,800 BTU / 2.0 kW"
+  ]
+ ],
+ "evap-a3": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "DC 12V/24V"
+  ],
+  [
+   "Air flow",
+   "220 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-480-4hole": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V/8A, 24V/4A"
+  ],
+  [
+   "Air flow",
+   "200 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-480-4": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V/8A, 24V/4A"
+  ],
+  [
+   "Air flow",
+   "200 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-480-4tc": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V/8A, 24V/4A"
+  ],
+  [
+   "Air flow",
+   "200 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-480-5": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V/8A, 24V/4A"
+  ],
+  [
+   "Air flow",
+   "200 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-480-5tc": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V/8A, 24V/4A"
+  ],
+  [
+   "Air flow",
+   "200 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-505": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8A / 24V, 4A"
+  ],
+  [
+   "Air flow",
+   "220 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-506": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8A"
+  ],
+  [
+   "Air flow",
+   "220 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-trio": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "DC 12V/24V"
+  ],
+  [
+   "Air flow",
+   "200 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "evap-500": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8A / 24V, 4A"
+  ],
+  [
+   "Air flow",
+   "280 CFM"
+  ],
+  [
+   "Cooling",
+   "8,200 BTU / 2.4 kW"
+  ]
+ ],
+ "evap-600": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8A / 24V, 4A"
+  ],
+  [
+   "Air flow",
+   "281 CFM"
+  ],
+  [
+   "Cooling",
+   "8,200 BTU / 2.4 kW"
+  ]
+ ],
+ "evap-600tc": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8A / 24V, 4A"
+  ],
+  [
+   "Air flow",
+   "281 CFM"
+  ],
+  [
+   "Cooling",
+   "8,200 BTU / 2.4 kW"
+  ]
+ ],
+ "evap-700": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 3.2A / 24V, 1.4A"
+  ],
+  [
+   "Air flow",
+   "281 CFM"
+  ],
+  [
+   "Cooling",
+   "8,200 BTU / 2.4 kW"
+  ]
+ ],
+ "evap-6002": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8A / 24V, 4A"
+  ],
+  [
+   "Air flow",
+   "480 CFM"
+  ],
+  [
+   "Cooling",
+   "9,500 BTU / 2.8 kW"
+  ]
+ ],
+ "evap-5002": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8A / 24V, 4A"
+  ],
+  [
+   "Air flow",
+   "390 CFM"
+  ],
+  [
+   "Cooling",
+   "9,500 BTU / 2.8 kW"
+  ]
+ ],
+ "cd-2400": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "cd-1800": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "cd-3000": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "cd-fan24": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "comp-tm16": [
+  [
+   "Vehicle",
+   "Universal (matched to vehicle)"
+  ],
+  [
+   "Power",
+   ""
+  ],
+  [
+   "Displacement",
+   ""
+  ],
+  [
+   "Voltage",
+   "12V / 24V"
+  ],
+  [
+   "Rated speed",
+   ""
+  ]
+ ],
+ "comp-tm21": [
+  [
+   "Vehicle",
+   "Universal (matched to vehicle)"
+  ],
+  [
+   "Power",
+   ""
+  ],
+  [
+   "Displacement",
+   ""
+  ],
+  [
+   "Voltage",
+   "12V / 24V"
+  ],
+  [
+   "Rated speed",
+   ""
+  ]
+ ],
+ "comp-sd508": [
+  [
+   "Vehicle",
+   "Universal (matched to vehicle)"
+  ],
+  [
+   "Displacement",
+   "138 cc"
+  ],
+  [
+   "Power",
+   ""
+  ]
+ ],
+ "comp-sd7h15": [
+  [
+   "Vehicle",
+   "Universal (matched to vehicle)"
+  ],
+  [
+   "Displacement",
+   "155 cc"
+  ],
+  [
+   "Power",
+   ""
+  ]
+ ],
+ "kit-404": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V / 24V"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "kit-432": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V, 8A"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "kit-howo": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "24V"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "kit-sitrak": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "24V"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "cd-roof": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "cd-pf300": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "cd-van12": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "cd-serp": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "comp-5h09": [
+  [
+   "Vehicle",
+   "Universal (matched to vehicle)"
+  ],
+  [
+   "Displacement",
+   "87 cc"
+  ],
+  [
+   "Power",
+   ""
+  ]
+ ],
+ "comp-5h14": [
+  [
+   "Vehicle",
+   "Universal (matched to vehicle)"
+  ],
+  [
+   "Displacement",
+   "138 cc"
+  ],
+  [
+   "Power",
+   ""
+  ]
+ ],
+ "comp-tm31": [
+  [
+   "Vehicle",
+   "Universal (matched to vehicle)"
+  ],
+  [
+   "Power",
+   ""
+  ],
+  [
+   "Displacement",
+   ""
+  ],
+  [
+   "Voltage",
+   ""
+  ],
+  [
+   "Rated speed",
+   ""
+  ]
+ ],
+ "comp-clutch": [
+  [
+   "Vehicle",
+   "Universal (matched to vehicle)"
+  ],
+  [
+   "Displacement",
+   ""
+  ],
+  [
+   "Power",
+   ""
+  ]
+ ],
+ "kit-van": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "12V"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "kit-bus": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "24V"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "kit-exc": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   "24V"
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "kit-custom": [
+  [
+   "Vehicle",
+   "Universal"
+  ],
+  [
+   "Voltage",
+   ""
+  ],
+  [
+   "Size",
+   ""
+  ]
+ ],
+ "pac-404-kit": [
+  [
+   "Vehicle",
+   "Trucks, vans, RVs, pickups"
+  ],
+  [
+   "Voltage",
+   "12V or 24V DC"
+  ],
+  [
+   "Air flow",
+   "180 CFM"
+  ],
+  [
+   "Cooling",
+   "6,800 BTU / 2.0 kW"
+  ]
+ ],
+ "pac-480-kit": [
+  [
+   "Vehicle",
+   "Trucks, vans, RVs, pickups"
+  ],
+  [
+   "Voltage",
+   "12V or 24V DC"
+  ],
+  [
+   "Air flow",
+   "200 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "pac-848-kit": [
+  [
+   "Vehicle",
+   "Trucks, vans, RVs"
+  ],
+  [
+   "Voltage",
+   "12V or 24V DC"
+  ],
+  [
+   "Air flow",
+   "610 CFM"
+  ],
+  [
+   "Cooling",
+   "10,200 BTU / 3.0 kW"
+  ]
+ ],
+ "pac-868-kit": [
+  [
+   "Vehicle",
+   "Long-haul trucks, RVs"
+  ],
+  [
+   "Voltage",
+   "12V or 24V DC"
+  ],
+  [
+   "Air flow",
+   "600 CFM"
+  ],
+  [
+   "Cooling",
+   "10,200 BTU / 3.0 kW"
+  ]
+ ],
+ "pac-backpack-4-kit": [
+  [
+   "Vehicle",
+   "Trucks, vans, RVs, pickups"
+  ],
+  [
+   "Voltage",
+   "12V or 24V DC"
+  ],
+  [
+   "Air flow",
+   "200 CFM"
+  ],
+  [
+   "Cooling",
+   "7,500 BTU / 2.2 kW"
+  ]
+ ],
+ "pac-12-backpack": [
+  [
+   "Vehicle",
+   "Trucks, vans, RVs, pickups"
+  ],
+  [
+   "Voltage",
+   "12V DC"
+  ],
+  [
+   "Air flow",
+   ""
+  ],
+  [
+   "Cooling",
+   "8,000 BTU / 2.3 kW"
+  ]
+ ],
+ "pac-24-backpack": [
+  [
+   "Vehicle",
+   "Trucks, vans, RVs, pickups"
+  ],
+  [
+   "Voltage",
+   "24V DC"
+  ],
+  [
+   "Air flow",
+   ""
+  ],
+  [
+   "Cooling",
+   "9,000 BTU / 2.6 kW"
+  ]
+ ],
+ "pac-12-split": [
+  [
+   "Vehicle",
+   "Trucks, vans, RVs"
+  ],
+  [
+   "Voltage",
+   "12V DC"
+  ],
+  [
+   "Air flow",
+   "420 CFM"
+  ],
+  [
+   "Cooling",
+   "8,000 BTU / 2.3 kW"
+  ]
+ ],
+ "pac-24-split": [
+  [
+   "Vehicle",
+   "Heavy trucks, RVs"
+  ],
+  [
+   "Voltage",
+   "24V DC"
+  ],
+  [
+   "Air flow",
+   ""
+  ],
+  [
+   "Cooling",
+   "9,000 BTU / 2.6 kW"
+  ]
+ ],
+ "pac-12-roof": [
+  [
+   "Vehicle",
+   "Vans, RVs, pickups"
+  ],
+  [
+   "Voltage",
+   "12V DC"
+  ],
+  [
+   "Air flow",
+   ""
+  ],
+  [
+   "Cooling",
+   "8,000 BTU / 2.3 kW"
+  ]
+ ],
+ "pac-24-roof": [
+  [
+   "Vehicle",
+   "Trucks, buses, RVs"
+  ],
+  [
+   "Voltage",
+   "24V DC"
+  ],
+  [
+   "Air flow",
+   ""
+  ],
+  [
+   "Cooling",
+   "9,000 BTU / 2.6 kW"
+  ]
+ ],
+ "pac-12-underbunk": [
+  [
+   "Vehicle",
+   "Trucks, vans, RVs"
+  ],
+  [
+   "Voltage",
+   "12V DC"
+  ],
+  [
+   "Air flow",
+   "420 CFM"
+  ],
+  [
+   "Cooling",
+   "8,000 BTU / 2.3 kW"
+  ]
+ ],
+ "pac-24-8outlet": [
+  [
+   "Vehicle",
+   "Long-haul trucks, RVs"
+  ],
+  [
+   "Voltage",
+   "24V DC"
+  ],
+  [
+   "Air flow",
+   "450 CFM"
+  ],
+  [
+   "Cooling",
+   "9,000 BTU / 2.6 kW"
+  ]
+ ],
+ "ev-toyota-hiace": [
+  [
+   "Vehicle",
+   "Toyota Hiace · Van · 2005–2024"
+  ],
+  [
+   "OE",
+   "88501-72020"
+  ]
+ ],
+ "comp-toyota-hiace": [
+  [
+   "Vehicle",
+   "Toyota Hiace · Van · 2005–2024"
+  ],
+  [
+   "OE",
+   "88320-6A490"
+  ]
+ ],
+ "cond-toyota-hiace": [
+  [
+   "Vehicle",
+   "Toyota Hiace · Van · 2005–2024"
+  ],
+  [
+   "OE",
+   "88460-26330"
+  ]
+ ],
+ "ev-toyota-hilux": [
+  [
+   "Vehicle",
+   "Toyota Hilux · Pickup · 2005–2024"
+  ],
+  [
+   "OE",
+   "88501-0K010 / 88501-0K090"
+  ]
+ ],
+ "comp-toyota-hilux": [
+  [
+   "Vehicle",
+   "Toyota Hilux · Pickup · 2005–2024"
+  ],
+  [
+   "OE",
+   "88320-0K080"
+  ]
+ ],
+ "cond-toyota-hilux": [
+  [
+   "Vehicle",
+   "Toyota Hilux · Pickup · 2005–2024"
+  ],
+  [
+   "OE",
+   "88460-0K020"
+  ]
+ ],
+ "ev-toyota-dyna": [
+  [
+   "Vehicle",
+   "Toyota Dyna · Light truck · 2001–2023"
+  ],
+  [
+   "OE",
+   "88501-37120"
+  ]
+ ],
+ "comp-toyota-dyna": [
+  [
+   "Vehicle",
+   "Toyota Dyna · Light truck · 2001–2023"
+  ],
+  [
+   "OE",
+   "88320-37070"
+  ]
+ ],
+ "cond-toyota-dyna": [
+  [
+   "Vehicle",
+   "Toyota Dyna · Light truck · 2001–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-toyota-coaster": [
+  [
+   "Vehicle",
+   "Toyota Coaster · Minibus · 2001–2024"
+  ],
+  [
+   "OE",
+   "88501-36080"
+  ]
+ ],
+ "comp-toyota-coaster": [
+  [
+   "Vehicle",
+   "Toyota Coaster · Minibus · 2001–2024"
+  ],
+  [
+   "OE",
+   "88320-36530"
+  ]
+ ],
+ "cond-toyota-coaster": [
+  [
+   "Vehicle",
+   "Toyota Coaster · Minibus · 2001–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-nissan-urvan": [
+  [
+   "Vehicle",
+   "Nissan Urvan · Van · 2001–2023"
+  ],
+  [
+   "OE",
+   "27280-VW000 / 27280-VZ00A"
+  ]
+ ],
+ "comp-nissan-urvan": [
+  [
+   "Vehicle",
+   "Nissan Urvan · Van · 2001–2023"
+  ],
+  [
+   "OE",
+   "92600-VZ00B / 92600-VZ20B"
+  ]
+ ],
+ "cond-nissan-urvan": [
+  [
+   "Vehicle",
+   "Nissan Urvan · Van · 2001–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-nissan-cabstar": [
+  [
+   "Vehicle",
+   "Nissan Cabstar · Light truck · 2006–2013"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-nissan-cabstar": [
+  [
+   "Vehicle",
+   "Nissan Cabstar · Light truck · 2006–2013"
+  ],
+  [
+   "OE",
+   "92600-MA000 / 92600-MA00C"
+  ]
+ ],
+ "cond-nissan-cabstar": [
+  [
+   "Vehicle",
+   "Nissan Cabstar · Light truck · 2006–2013"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-nissan-navara": [
+  [
+   "Vehicle",
+   "Nissan Navara · Pickup · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-nissan-navara": [
+  [
+   "Vehicle",
+   "Nissan Navara · Pickup · 2005–2024"
+  ],
+  [
+   "OE",
+   "92600-EB400 / 92600-EB70A"
+  ]
+ ],
+ "cond-nissan-navara": [
+  [
+   "Vehicle",
+   "Nissan Navara · Pickup · 2005–2024"
+  ],
+  [
+   "OE",
+   "92100-EA00A / 92100-EB01A"
+  ]
+ ],
+ "ev-mitsubishi-fuso-canter": [
+  [
+   "Vehicle",
+   "Mitsubishi Fuso Canter · Light truck · 2002–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-mitsubishi-fuso-canter": [
+  [
+   "Vehicle",
+   "Mitsubishi Fuso Canter · Light truck · 2002–2023"
+  ],
+  [
+   "OE",
+   "MK512758 / MC182894"
+  ]
+ ],
+ "cond-mitsubishi-fuso-canter": [
+  [
+   "Vehicle",
+   "Mitsubishi Fuso Canter · Light truck · 2002–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mitsubishi-fuso-fighter": [
+  [
+   "Vehicle",
+   "Mitsubishi Fuso Fighter · Medium truck · 2002–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-mitsubishi-fuso-fighter": [
+  [
+   "Vehicle",
+   "Mitsubishi Fuso Fighter · Medium truck · 2002–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-mitsubishi-fuso-fighter": [
+  [
+   "Vehicle",
+   "Mitsubishi Fuso Fighter · Medium truck · 2002–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mitsubishi-l300": [
+  [
+   "Vehicle",
+   "Mitsubishi L300 · Van · 1994–2023"
+  ],
+  [
+   "OE",
+   "7810A183 / 7810A036"
+  ]
+ ],
+ "comp-mitsubishi-l300": [
+  [
+   "Vehicle",
+   "Mitsubishi L300 · Van · 1994–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-mitsubishi-l300": [
+  [
+   "Vehicle",
+   "Mitsubishi L300 · Van · 1994–2023"
+  ],
+  [
+   "OE",
+   "MB946630 / MR958656"
+  ]
+ ],
+ "ev-isuzu-n-series": [
+  [
+   "Vehicle",
+   "Isuzu N-Series · Light truck · 2006–2023"
+  ],
+  [
+   "OE",
+   "8972055640"
+  ]
+ ],
+ "comp-isuzu-n-series": [
+  [
+   "Vehicle",
+   "Isuzu N-Series · Light truck · 2006–2023"
+  ],
+  [
+   "OE",
+   "8973204031 / 8982143210"
+  ]
+ ],
+ "cond-isuzu-n-series": [
+  [
+   "Vehicle",
+   "Isuzu N-Series · Light truck · 2006–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-isuzu-npr-nqr": [
+  [
+   "Vehicle",
+   "Isuzu NPR / NQR · Light truck · 2006–2023"
+  ],
+  [
+   "OE",
+   "8972055640"
+  ]
+ ],
+ "comp-isuzu-npr-nqr": [
+  [
+   "Vehicle",
+   "Isuzu NPR / NQR · Light truck · 2006–2023"
+  ],
+  [
+   "OE",
+   "8973204031 / 8982143210"
+  ]
+ ],
+ "cond-isuzu-npr-nqr": [
+  [
+   "Vehicle",
+   "Isuzu NPR / NQR · Light truck · 2006–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-isuzu-f-series": [
+  [
+   "Vehicle",
+   "Isuzu F-Series · Heavy truck · 2007–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-isuzu-f-series": [
+  [
+   "Vehicle",
+   "Isuzu F-Series · Heavy truck · 2007–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-isuzu-f-series": [
+  [
+   "Vehicle",
+   "Isuzu F-Series · Heavy truck · 2007–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-hyundai-h100-porter": [
+  [
+   "Vehicle",
+   "Hyundai H100 / Porter · Light truck · 2004–2023"
+  ],
+  [
+   "OE",
+   "97140-1H500"
+  ]
+ ],
+ "comp-hyundai-h100-porter": [
+  [
+   "Vehicle",
+   "Hyundai H100 / Porter · Light truck · 2004–2023"
+  ],
+  [
+   "OE",
+   "97701-4F600 / 97701-4E330"
+  ]
+ ],
+ "cond-hyundai-h100-porter": [
+  [
+   "Vehicle",
+   "Hyundai H100 / Porter · Light truck · 2004–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-hyundai-h-1-staria": [
+  [
+   "Vehicle",
+   "Hyundai H-1 / Staria · Van · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-hyundai-h-1-staria": [
+  [
+   "Vehicle",
+   "Hyundai H-1 / Staria · Van · 2007–2024"
+  ],
+  [
+   "OE",
+   "97701-4A021 / 97701-4A300"
+  ]
+ ],
+ "cond-hyundai-h-1-staria": [
+  [
+   "Vehicle",
+   "Hyundai H-1 / Staria · Van · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-hyundai-mighty": [
+  [
+   "Vehicle",
+   "Hyundai Mighty · Medium truck · 2004–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-hyundai-mighty": [
+  [
+   "Vehicle",
+   "Hyundai Mighty · Medium truck · 2004–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-hyundai-mighty": [
+  [
+   "Vehicle",
+   "Hyundai Mighty · Medium truck · 2004–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-ford-transit": [
+  [
+   "Vehicle",
+   "Ford Transit · Van · 2006–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-ford-transit": [
+  [
+   "Vehicle",
+   "Ford Transit · Van · 2006–2024"
+  ],
+  [
+   "OE",
+   "6C11-19D629-BC / BK31-19D629-AB"
+  ]
+ ],
+ "cond-ford-transit": [
+  [
+   "Vehicle",
+   "Ford Transit · Van · 2006–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-ford-ranger": [
+  [
+   "Vehicle",
+   "Ford Ranger · Pickup · 2011–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-ford-ranger": [
+  [
+   "Vehicle",
+   "Ford Ranger · Pickup · 2011–2024"
+  ],
+  [
+   "OE",
+   "AB39-19D629-BB / UC9M-19D629-BB"
+  ]
+ ],
+ "cond-ford-ranger": [
+  [
+   "Vehicle",
+   "Ford Ranger · Pickup · 2011–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-ford-f-series": [
+  [
+   "Vehicle",
+   "Ford F-Series · Pickup · 2004–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-ford-f-series": [
+  [
+   "Vehicle",
+   "Ford F-Series · Pickup · 2004–2024"
+  ],
+  [
+   "OE",
+   "AL3Z-19703-A / 9L3Z-19703-E"
+  ]
+ ],
+ "cond-ford-f-series": [
+  [
+   "Vehicle",
+   "Ford F-Series · Pickup · 2004–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mercedes-benz-trucks-actros": [
+  [
+   "Vehicle",
+   "Mercedes-Benz Trucks Actros · Heavy truck · 2003–2024"
+  ],
+  [
+   "OE",
+   "001 830 49 58 / 001 830 84 58"
+  ]
+ ],
+ "comp-mercedes-benz-trucks-actros": [
+  [
+   "Vehicle",
+   "Mercedes-Benz Trucks Actros · Heavy truck · 2003–2024"
+  ],
+  [
+   "OE",
+   "000 230 15 11 / A 541 230 11 11"
+  ]
+ ],
+ "cond-mercedes-benz-trucks-actros": [
+  [
+   "Vehicle",
+   "Mercedes-Benz Trucks Actros · Heavy truck · 2003–2024"
+  ],
+  [
+   "OE",
+   "942 500 01 54 / 942 500 00 54"
+  ]
+ ],
+ "ev-mercedes-benz-trucks-atego": [
+  [
+   "Vehicle",
+   "Mercedes-Benz Trucks Atego · Medium truck · 2004–2024"
+  ],
+  [
+   "OE",
+   "001 830 83 58"
+  ]
+ ],
+ "comp-mercedes-benz-trucks-atego": [
+  [
+   "Vehicle",
+   "Mercedes-Benz Trucks Atego · Medium truck · 2004–2024"
+  ],
+  [
+   "OE",
+   "A 541 230 11 11"
+  ]
+ ],
+ "cond-mercedes-benz-trucks-atego": [
+  [
+   "Vehicle",
+   "Mercedes-Benz Trucks Atego · Medium truck · 2004–2024"
+  ],
+  [
+   "OE",
+   "970 500 01 54"
+  ]
+ ],
+ "ev-volvo-trucks-fh": [
+  [
+   "Vehicle",
+   "Volvo Trucks FH · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "21063612"
+  ]
+ ],
+ "comp-volvo-trucks-fh": [
+  [
+   "Vehicle",
+   "Volvo Trucks FH · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "20538307 / 21184142"
+  ]
+ ],
+ "cond-volvo-trucks-fh": [
+  [
+   "Vehicle",
+   "Volvo Trucks FH · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "20555299 / 20838901"
+  ]
+ ],
+ "ev-volvo-trucks-fm": [
+  [
+   "Vehicle",
+   "Volvo Trucks FM · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "21063612"
+  ]
+ ],
+ "comp-volvo-trucks-fm": [
+  [
+   "Vehicle",
+   "Volvo Trucks FM · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "20538307 / 21184142"
+  ]
+ ],
+ "cond-volvo-trucks-fm": [
+  [
+   "Vehicle",
+   "Volvo Trucks FM · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "20838903 / RC.650.321"
+  ]
+ ],
+ "ev-volvo-trucks-fmx": [
+  [
+   "Vehicle",
+   "Volvo Trucks FMX · Heavy truck · 2010–2024"
+  ],
+  [
+   "OE",
+   "21063612"
+  ]
+ ],
+ "comp-volvo-trucks-fmx": [
+  [
+   "Vehicle",
+   "Volvo Trucks FMX · Heavy truck · 2010–2024"
+  ],
+  [
+   "OE",
+   "20538307"
+  ]
+ ],
+ "cond-volvo-trucks-fmx": [
+  [
+   "Vehicle",
+   "Volvo Trucks FMX · Heavy truck · 2010–2024"
+  ],
+  [
+   "OE",
+   "21893823"
+  ]
+ ],
+ "ev-man-tgx": [
+  [
+   "Vehicle",
+   "MAN TGX · Heavy truck · 2007–2024"
+  ],
+  [
+   "OE",
+   "81.61920.6036"
+  ]
+ ],
+ "comp-man-tgx": [
+  [
+   "Vehicle",
+   "MAN TGX · Heavy truck · 2007–2024"
+  ],
+  [
+   "OE",
+   "51779707028 / 81619066012"
+  ]
+ ],
+ "cond-man-tgx": [
+  [
+   "Vehicle",
+   "MAN TGX · Heavy truck · 2007–2024"
+  ],
+  [
+   "OE",
+   "81.61920.0032 / 81.61920.0030"
+  ]
+ ],
+ "ev-man-tgs": [
+  [
+   "Vehicle",
+   "MAN TGS · Heavy truck · 2007–2024"
+  ],
+  [
+   "OE",
+   "81.61920.6036"
+  ]
+ ],
+ "comp-man-tgs": [
+  [
+   "Vehicle",
+   "MAN TGS · Heavy truck · 2007–2024"
+  ],
+  [
+   "OE",
+   "51779707028 / 81619066012"
+  ]
+ ],
+ "cond-man-tgs": [
+  [
+   "Vehicle",
+   "MAN TGS · Heavy truck · 2007–2024"
+  ],
+  [
+   "OE",
+   "81.61920.0030 / 81.61920.0029"
+  ]
+ ],
+ "ev-man-tgm": [
+  [
+   "Vehicle",
+   "MAN TGM · Medium truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "81.61920.6036"
+  ]
+ ],
+ "comp-man-tgm": [
+  [
+   "Vehicle",
+   "MAN TGM · Medium truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "51779707028 / 51779707018"
+  ]
+ ],
+ "cond-man-tgm": [
+  [
+   "Vehicle",
+   "MAN TGM · Medium truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "81.61920.0036 / 81.61920.0024"
+  ]
+ ],
+ "ev-scania-r-series": [
+  [
+   "Vehicle",
+   "Scania R Series · Heavy truck · 2004–2024"
+  ],
+  [
+   "OE",
+   "1772726"
+  ]
+ ],
+ "comp-scania-r-series": [
+  [
+   "Vehicle",
+   "Scania R Series · Heavy truck · 2004–2024"
+  ],
+  [
+   "OE",
+   "1888032 / 1531196"
+  ]
+ ],
+ "cond-scania-r-series": [
+  [
+   "Vehicle",
+   "Scania R Series · Heavy truck · 2004–2024"
+  ],
+  [
+   "OE",
+   "1886171"
+  ]
+ ],
+ "ev-scania-g-series": [
+  [
+   "Vehicle",
+   "Scania G Series · Heavy truck · 2007–2024"
+  ],
+  [
+   "OE",
+   "1772726"
+  ]
+ ],
+ "comp-scania-g-series": [
+  [
+   "Vehicle",
+   "Scania G Series · Heavy truck · 2007–2024"
+  ],
+  [
+   "OE",
+   "1888032 / 1531196"
+  ]
+ ],
+ "cond-scania-g-series": [
+  [
+   "Vehicle",
+   "Scania G Series · Heavy truck · 2007–2024"
+  ],
+  [
+   "OE",
+   "1886171"
+  ]
+ ],
+ "ev-scania-p-series": [
+  [
+   "Vehicle",
+   "Scania P Series · Heavy truck · 2004–2024"
+  ],
+  [
+   "OE",
+   "1772726"
+  ]
+ ],
+ "comp-scania-p-series": [
+  [
+   "Vehicle",
+   "Scania P Series · Heavy truck · 2004–2024"
+  ],
+  [
+   "OE",
+   "1888032 / 1531196"
+  ]
+ ],
+ "cond-scania-p-series": [
+  [
+   "Vehicle",
+   "Scania P Series · Heavy truck · 2004–2024"
+  ],
+  [
+   "OE",
+   "1886171"
+  ]
+ ],
+ "ev-daf-xf": [
+  [
+   "Vehicle",
+   "DAF XF · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-daf-xf": [
+  [
+   "Vehicle",
+   "DAF XF · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-daf-xf": [
+  [
+   "Vehicle",
+   "DAF XF · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "1629115"
+  ]
+ ],
+ "ev-daf-cf": [
+  [
+   "Vehicle",
+   "DAF CF · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-daf-cf": [
+  [
+   "Vehicle",
+   "DAF CF · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-daf-cf": [
+  [
+   "Vehicle",
+   "DAF CF · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "1629115"
+  ]
+ ],
+ "ev-daf-lf": [
+  [
+   "Vehicle",
+   "DAF LF · Light truck · 2001–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-daf-lf": [
+  [
+   "Vehicle",
+   "DAF LF · Light truck · 2001–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-daf-lf": [
+  [
+   "Vehicle",
+   "DAF LF · Light truck · 2001–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-iveco-daily": [
+  [
+   "Vehicle",
+   "Iveco Daily · Van · 2006–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-iveco-daily": [
+  [
+   "Vehicle",
+   "Iveco Daily · Van · 2006–2024"
+  ],
+  [
+   "OE",
+   "5801362246"
+  ]
+ ],
+ "cond-iveco-daily": [
+  [
+   "Vehicle",
+   "Iveco Daily · Van · 2006–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-iveco-eurocargo": [
+  [
+   "Vehicle",
+   "Iveco Eurocargo · Medium truck · 2003–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-iveco-eurocargo": [
+  [
+   "Vehicle",
+   "Iveco Eurocargo · Medium truck · 2003–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-iveco-eurocargo": [
+  [
+   "Vehicle",
+   "Iveco Eurocargo · Medium truck · 2003–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-iveco-s-way": [
+  [
+   "Vehicle",
+   "Iveco S-Way · Heavy truck · 2019–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-iveco-s-way": [
+  [
+   "Vehicle",
+   "Iveco S-Way · Heavy truck · 2019–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-iveco-s-way": [
+  [
+   "Vehicle",
+   "Iveco S-Way · Heavy truck · 2019–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-tata-motors-lpt": [
+  [
+   "Vehicle",
+   "Tata Motors LPT · Medium truck · 2005–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-tata-motors-lpt": [
+  [
+   "Vehicle",
+   "Tata Motors LPT · Medium truck · 2005–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-tata-motors-lpt": [
+  [
+   "Vehicle",
+   "Tata Motors LPT · Medium truck · 2005–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-tata-motors-prima": [
+  [
+   "Vehicle",
+   "Tata Motors Prima · Heavy truck · 2008–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-tata-motors-prima": [
+  [
+   "Vehicle",
+   "Tata Motors Prima · Heavy truck · 2008–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-tata-motors-prima": [
+  [
+   "Vehicle",
+   "Tata Motors Prima · Heavy truck · 2008–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-ashok-leyland-partner": [
+  [
+   "Vehicle",
+   "Ashok Leyland Partner · Light truck · 2015–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-ashok-leyland-partner": [
+  [
+   "Vehicle",
+   "Ashok Leyland Partner · Light truck · 2015–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-ashok-leyland-partner": [
+  [
+   "Vehicle",
+   "Ashok Leyland Partner · Light truck · 2015–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-ashok-leyland-boss": [
+  [
+   "Vehicle",
+   "Ashok Leyland Boss · Medium truck · 2015–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-ashok-leyland-boss": [
+  [
+   "Vehicle",
+   "Ashok Leyland Boss · Medium truck · 2015–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-ashok-leyland-boss": [
+  [
+   "Vehicle",
+   "Ashok Leyland Boss · Medium truck · 2015–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-ashok-leyland-captain": [
+  [
+   "Vehicle",
+   "Ashok Leyland Captain · Heavy truck · 2013–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-ashok-leyland-captain": [
+  [
+   "Vehicle",
+   "Ashok Leyland Captain · Heavy truck · 2013–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-ashok-leyland-captain": [
+  [
+   "Vehicle",
+   "Ashok Leyland Captain · Heavy truck · 2013–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-sinotruk-howo": [
+  [
+   "Vehicle",
+   "Sinotruk HOWO · Heavy truck · 2004–2024"
+  ],
+  [
+   "OE",
+   "WG1642820005 / AZ1642820010"
+  ]
+ ],
+ "comp-sinotruk-howo": [
+  [
+   "Vehicle",
+   "Sinotruk HOWO · Heavy truck · 2004–2024"
+  ],
+  [
+   "OE",
+   "WG1500139001"
+  ]
+ ],
+ "cond-sinotruk-howo": [
+  [
+   "Vehicle",
+   "Sinotruk HOWO · Heavy truck · 2004–2024"
+  ],
+  [
+   "OE",
+   "WG1642820047 / WG1630820073"
+  ]
+ ],
+ "ev-sinotruk-howo-a7": [
+  [
+   "Vehicle",
+   "Sinotruk HOWO A7 · Heavy truck · 2009–2024"
+  ],
+  [
+   "OE",
+   "WG1642820005"
+  ]
+ ],
+ "comp-sinotruk-howo-a7": [
+  [
+   "Vehicle",
+   "Sinotruk HOWO A7 · Heavy truck · 2009–2024"
+  ],
+  [
+   "OE",
+   "WG1500139001"
+  ]
+ ],
+ "cond-sinotruk-howo-a7": [
+  [
+   "Vehicle",
+   "Sinotruk HOWO A7 · Heavy truck · 2009–2024"
+  ],
+  [
+   "OE",
+   "WG1642820010 / WG1664820103-1"
+  ]
+ ],
+ "ev-foton-auman": [
+  [
+   "Vehicle",
+   "Foton Auman · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "H4812010001A0 / 1B24981280076"
+  ]
+ ],
+ "comp-foton-auman": [
+  [
+   "Vehicle",
+   "Foton Auman · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "H4812034403A0"
+  ]
+ ],
+ "cond-foton-auman": [
+  [
+   "Vehicle",
+   "Foton Auman · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "H4812020001A0 / 1B24981280041"
+  ]
+ ],
+ "ev-foton-aumark": [
+  [
+   "Vehicle",
+   "Foton Aumark · Light truck · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-foton-aumark": [
+  [
+   "Vehicle",
+   "Foton Aumark · Light truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "K1812030006A0 / F1B20081200301Y0379"
+  ]
+ ],
+ "cond-foton-aumark": [
+  [
+   "Vehicle",
+   "Foton Aumark · Light truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "L0812020009A0 / L0812010001A0"
+  ]
+ ],
+ "ev-shacman-delong-f3000": [
+  [
+   "Vehicle",
+   "Shacman DeLong F3000 · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "DZ13241821114"
+  ]
+ ],
+ "comp-shacman-delong-f3000": [
+  [
+   "Vehicle",
+   "Shacman DeLong F3000 · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "DZ15221840303 / DZ13241824121"
+  ]
+ ],
+ "cond-shacman-delong-f3000": [
+  [
+   "Vehicle",
+   "Shacman DeLong F3000 · Heavy truck · 2005–2024"
+  ],
+  [
+   "OE",
+   "DZ13241824330"
+  ]
+ ],
+ "ev-shacman-delong-x3000": [
+  [
+   "Vehicle",
+   "Shacman DeLong X3000 · Heavy truck · 2009–2024"
+  ],
+  [
+   "OE",
+   "DZ13241821114"
+  ]
+ ],
+ "comp-shacman-delong-x3000": [
+  [
+   "Vehicle",
+   "Shacman DeLong X3000 · Heavy truck · 2009–2024"
+  ],
+  [
+   "OE",
+   "DZ13241824121"
+  ]
+ ],
+ "cond-shacman-delong-x3000": [
+  [
+   "Vehicle",
+   "Shacman DeLong X3000 · Heavy truck · 2009–2024"
+  ],
+  [
+   "OE",
+   "DZ13241824370"
+  ]
+ ],
+ "ev-shacman-delong-m3000": [
+  [
+   "Vehicle",
+   "Shacman DeLong M3000 · Heavy truck · 2009–2024"
+  ],
+  [
+   "OE",
+   "DZ13241821114"
+  ]
+ ],
+ "comp-shacman-delong-m3000": [
+  [
+   "Vehicle",
+   "Shacman DeLong M3000 · Heavy truck · 2009–2024"
+  ],
+  [
+   "OE",
+   "DZ13241824121"
+  ]
+ ],
+ "cond-shacman-delong-m3000": [
+  [
+   "Vehicle",
+   "Shacman DeLong M3000 · Heavy truck · 2009–2024"
+  ],
+  [
+   "OE",
+   "DZ132418450"
+  ]
+ ],
+ "ev-toyota-corolla": [
+  [
+   "Vehicle",
+   "Toyota Corolla · Sedan · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-toyota-corolla": [
+  [
+   "Vehicle",
+   "Toyota Corolla · Sedan · 2007–2024"
+  ],
+  [
+   "OE",
+   "88310-02510 / 88310-02500"
+  ]
+ ],
+ "cond-toyota-corolla": [
+  [
+   "Vehicle",
+   "Toyota Corolla · Sedan · 2007–2024"
+  ],
+  [
+   "OE",
+   "88450-12280 / 88450-02330"
+  ]
+ ],
+ "ev-toyota-camry": [
+  [
+   "Vehicle",
+   "Toyota Camry · Sedan · 2006–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-toyota-camry": [
+  [
+   "Vehicle",
+   "Toyota Camry · Sedan · 2006–2024"
+  ],
+  [
+   "OE",
+   "88310-06390 / 88310-06420"
+  ]
+ ],
+ "cond-toyota-camry": [
+  [
+   "Vehicle",
+   "Toyota Camry · Sedan · 2006–2024"
+  ],
+  [
+   "OE",
+   "88460-06220 / 88460-33100"
+  ]
+ ],
+ "ev-toyota-land-cruiser": [
+  [
+   "Vehicle",
+   "Toyota Land Cruiser · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-toyota-land-cruiser": [
+  [
+   "Vehicle",
+   "Toyota Land Cruiser · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   "88320-6A300"
+  ]
+ ],
+ "cond-toyota-land-cruiser": [
+  [
+   "Vehicle",
+   "Toyota Land Cruiser · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   "88460-60400 / 88460-60903"
+  ]
+ ],
+ "ev-toyota-prado": [
+  [
+   "Vehicle",
+   "Toyota Prado · SUV · 2009–2024"
+  ],
+  [
+   "OE",
+   "88501-0G021"
+  ]
+ ],
+ "comp-toyota-prado": [
+  [
+   "Vehicle",
+   "Toyota Prado · SUV · 2009–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-toyota-prado": [
+  [
+   "Vehicle",
+   "Toyota Prado · SUV · 2009–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-toyota-yaris": [
+  [
+   "Vehicle",
+   "Toyota Yaris · Hatchback · 2006–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-toyota-yaris": [
+  [
+   "Vehicle",
+   "Toyota Yaris · Hatchback · 2006–2024"
+  ],
+  [
+   "OE",
+   "88310-0D200 / 88310-0D400"
+  ]
+ ],
+ "cond-toyota-yaris": [
+  [
+   "Vehicle",
+   "Toyota Yaris · Hatchback · 2006–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-nissan-sunny": [
+  [
+   "Vehicle",
+   "Nissan Sunny · Sedan · 2011–2023"
+  ],
+  [
+   "OE",
+   "27280-1HD0A"
+  ]
+ ],
+ "comp-nissan-sunny": [
+  [
+   "Vehicle",
+   "Nissan Sunny · Sedan · 2011–2023"
+  ],
+  [
+   "OE",
+   "92600-1HC19 / 92600-1HC1B"
+  ]
+ ],
+ "cond-nissan-sunny": [
+  [
+   "Vehicle",
+   "Nissan Sunny · Sedan · 2011–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-nissan-altima": [
+  [
+   "Vehicle",
+   "Nissan Altima · Sedan · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-nissan-altima": [
+  [
+   "Vehicle",
+   "Nissan Altima · Sedan · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-nissan-altima": [
+  [
+   "Vehicle",
+   "Nissan Altima · Sedan · 2007–2024"
+  ],
+  [
+   "OE",
+   "92100-8J000"
+  ]
+ ],
+ "ev-nissan-patrol": [
+  [
+   "Vehicle",
+   "Nissan Patrol · SUV · 2010–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-nissan-patrol": [
+  [
+   "Vehicle",
+   "Nissan Patrol · SUV · 2010–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-nissan-patrol": [
+  [
+   "Vehicle",
+   "Nissan Patrol · SUV · 2010–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-nissan-x-trail": [
+  [
+   "Vehicle",
+   "Nissan X-Trail · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-nissan-x-trail": [
+  [
+   "Vehicle",
+   "Nissan X-Trail · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   "92600-JG30A / 92600-EN22A"
+  ]
+ ],
+ "cond-nissan-x-trail": [
+  [
+   "Vehicle",
+   "Nissan X-Trail · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mitsubishi-attrage": [
+  [
+   "Vehicle",
+   "Mitsubishi Attrage · Sedan · 2013–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-mitsubishi-attrage": [
+  [
+   "Vehicle",
+   "Mitsubishi Attrage · Sedan · 2013–2023"
+  ],
+  [
+   "OE",
+   "7813A385 / 7813A526"
+  ]
+ ],
+ "cond-mitsubishi-attrage": [
+  [
+   "Vehicle",
+   "Mitsubishi Attrage · Sedan · 2013–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mitsubishi-lancer": [
+  [
+   "Vehicle",
+   "Mitsubishi Lancer · Sedan · 2007–2017"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-mitsubishi-lancer": [
+  [
+   "Vehicle",
+   "Mitsubishi Lancer · Sedan · 2007–2017"
+  ],
+  [
+   "OE",
+   "7813A618 / 7813A321"
+  ]
+ ],
+ "cond-mitsubishi-lancer": [
+  [
+   "Vehicle",
+   "Mitsubishi Lancer · Sedan · 2007–2017"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mitsubishi-pajero": [
+  [
+   "Vehicle",
+   "Mitsubishi Pajero · SUV · 2006–2021"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-mitsubishi-pajero": [
+  [
+   "Vehicle",
+   "Mitsubishi Pajero · SUV · 2006–2021"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-mitsubishi-pajero": [
+  [
+   "Vehicle",
+   "Mitsubishi Pajero · SUV · 2006–2021"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mitsubishi-outlander": [
+  [
+   "Vehicle",
+   "Mitsubishi Outlander · SUV · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-mitsubishi-outlander": [
+  [
+   "Vehicle",
+   "Mitsubishi Outlander · SUV · 2012–2024"
+  ],
+  [
+   "OE",
+   "7813A618 / 7813A835"
+  ]
+ ],
+ "cond-mitsubishi-outlander": [
+  [
+   "Vehicle",
+   "Mitsubishi Outlander · SUV · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-honda-civic": [
+  [
+   "Vehicle",
+   "Honda Civic · Sedan · 2006–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-honda-civic": [
+  [
+   "Vehicle",
+   "Honda Civic · Sedan · 2006–2024"
+  ],
+  [
+   "OE",
+   "38810-RNA-A02"
+  ]
+ ],
+ "cond-honda-civic": [
+  [
+   "Vehicle",
+   "Honda Civic · Sedan · 2006–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-honda-accord": [
+  [
+   "Vehicle",
+   "Honda Accord · Sedan · 2008–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-honda-accord": [
+  [
+   "Vehicle",
+   "Honda Accord · Sedan · 2008–2024"
+  ],
+  [
+   "OE",
+   "38810-5A2-A01"
+  ]
+ ],
+ "cond-honda-accord": [
+  [
+   "Vehicle",
+   "Honda Accord · Sedan · 2008–2024"
+  ],
+  [
+   "OE",
+   "80110-T2F-Y01"
+  ]
+ ],
+ "ev-honda-cr-v": [
+  [
+   "Vehicle",
+   "Honda CR-V · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   "80211-T0A-A01"
+  ]
+ ],
+ "comp-honda-cr-v": [
+  [
+   "Vehicle",
+   "Honda CR-V · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   "38810-RZY-A01 / 38810-5LA-A01"
+  ]
+ ],
+ "cond-honda-cr-v": [
+  [
+   "Vehicle",
+   "Honda CR-V · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   "80110-T0A-A01"
+  ]
+ ],
+ "ev-hyundai-accent": [
+  [
+   "Vehicle",
+   "Hyundai Accent · Sedan · 2011–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-hyundai-accent": [
+  [
+   "Vehicle",
+   "Hyundai Accent · Sedan · 2011–2023"
+  ],
+  [
+   "OE",
+   "97701-1R100"
+  ]
+ ],
+ "cond-hyundai-accent": [
+  [
+   "Vehicle",
+   "Hyundai Accent · Sedan · 2011–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-hyundai-elantra": [
+  [
+   "Vehicle",
+   "Hyundai Elantra · Sedan · 2011–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-hyundai-elantra": [
+  [
+   "Vehicle",
+   "Hyundai Elantra · Sedan · 2011–2024"
+  ],
+  [
+   "OE",
+   "97701-3X500 / 97701-3X000"
+  ]
+ ],
+ "cond-hyundai-elantra": [
+  [
+   "Vehicle",
+   "Hyundai Elantra · Sedan · 2011–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-hyundai-sonata": [
+  [
+   "Vehicle",
+   "Hyundai Sonata · Sedan · 2010–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-hyundai-sonata": [
+  [
+   "Vehicle",
+   "Hyundai Sonata · Sedan · 2010–2024"
+  ],
+  [
+   "OE",
+   "97701-3K220 / 97701-C2500"
+  ]
+ ],
+ "cond-hyundai-sonata": [
+  [
+   "Vehicle",
+   "Hyundai Sonata · Sedan · 2010–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-hyundai-tucson": [
+  [
+   "Vehicle",
+   "Hyundai Tucson · SUV · 2010–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-hyundai-tucson": [
+  [
+   "Vehicle",
+   "Hyundai Tucson · SUV · 2010–2024"
+  ],
+  [
+   "OE",
+   "97701-2S500 / 97701-2Y500"
+  ]
+ ],
+ "cond-hyundai-tucson": [
+  [
+   "Vehicle",
+   "Hyundai Tucson · SUV · 2010–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-kia-k3": [
+  [
+   "Vehicle",
+   "Kia K3 · Sedan · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-kia-k3": [
+  [
+   "Vehicle",
+   "Kia K3 · Sedan · 2012–2024"
+  ],
+  [
+   "OE",
+   "97701-A5200"
+  ]
+ ],
+ "cond-kia-k3": [
+  [
+   "Vehicle",
+   "Kia K3 · Sedan · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-kia-k5": [
+  [
+   "Vehicle",
+   "Kia K5 · Sedan · 2011–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-kia-k5": [
+  [
+   "Vehicle",
+   "Kia K5 · Sedan · 2011–2024"
+  ],
+  [
+   "OE",
+   "97701-2G270"
+  ]
+ ],
+ "cond-kia-k5": [
+  [
+   "Vehicle",
+   "Kia K5 · Sedan · 2011–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-kia-sportage": [
+  [
+   "Vehicle",
+   "Kia Sportage · SUV · 2010–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-kia-sportage": [
+  [
+   "Vehicle",
+   "Kia Sportage · SUV · 2010–2024"
+  ],
+  [
+   "OE",
+   "97701-2S500 / 97701-2Y500"
+  ]
+ ],
+ "cond-kia-sportage": [
+  [
+   "Vehicle",
+   "Kia Sportage · SUV · 2010–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-kia-sorento": [
+  [
+   "Vehicle",
+   "Kia Sorento · SUV · 2010–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-kia-sorento": [
+  [
+   "Vehicle",
+   "Kia Sorento · SUV · 2010–2024"
+  ],
+  [
+   "OE",
+   "97701-2W050 / 97701-1U500"
+  ]
+ ],
+ "cond-kia-sorento": [
+  [
+   "Vehicle",
+   "Kia Sorento · SUV · 2010–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-ford-territory": [
+  [
+   "Vehicle",
+   "Ford Territory · SUV · 2018–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-ford-territory": [
+  [
+   "Vehicle",
+   "Ford Territory · SUV · 2018–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-ford-territory": [
+  [
+   "Vehicle",
+   "Ford Territory · SUV · 2018–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-ford-edge": [
+  [
+   "Vehicle",
+   "Ford Edge · SUV · 2015–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-ford-edge": [
+  [
+   "Vehicle",
+   "Ford Edge · SUV · 2015–2023"
+  ],
+  [
+   "OE",
+   "F2GZ-19703-B"
+  ]
+ ],
+ "cond-ford-edge": [
+  [
+   "Vehicle",
+   "Ford Edge · SUV · 2015–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-ford-explorer": [
+  [
+   "Vehicle",
+   "Ford Explorer · SUV · 2011–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-ford-explorer": [
+  [
+   "Vehicle",
+   "Ford Explorer · SUV · 2011–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-ford-explorer": [
+  [
+   "Vehicle",
+   "Ford Explorer · SUV · 2011–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-ford-mustang": [
+  [
+   "Vehicle",
+   "Ford Mustang · Coupe · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-ford-mustang": [
+  [
+   "Vehicle",
+   "Ford Mustang · Coupe · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-ford-mustang": [
+  [
+   "Vehicle",
+   "Ford Mustang · Coupe · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-chevrolet-malibu": [
+  [
+   "Vehicle",
+   "Chevrolet Malibu · Sedan · 2010–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-chevrolet-malibu": [
+  [
+   "Vehicle",
+   "Chevrolet Malibu · Sedan · 2010–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-chevrolet-malibu": [
+  [
+   "Vehicle",
+   "Chevrolet Malibu · Sedan · 2010–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-chevrolet-captiva": [
+  [
+   "Vehicle",
+   "Chevrolet Captiva · SUV · 2006–2018"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-chevrolet-captiva": [
+  [
+   "Vehicle",
+   "Chevrolet Captiva · SUV · 2006–2018"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-chevrolet-captiva": [
+  [
+   "Vehicle",
+   "Chevrolet Captiva · SUV · 2006–2018"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-chevrolet-tahoe": [
+  [
+   "Vehicle",
+   "Chevrolet Tahoe · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-chevrolet-tahoe": [
+  [
+   "Vehicle",
+   "Chevrolet Tahoe · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-chevrolet-tahoe": [
+  [
+   "Vehicle",
+   "Chevrolet Tahoe · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-bmw-3-series": [
+  [
+   "Vehicle",
+   "BMW 3 Series · Sedan · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-bmw-3-series": [
+  [
+   "Vehicle",
+   "BMW 3 Series · Sedan · 2005–2024"
+  ],
+  [
+   "OE",
+   "64529122618"
+  ]
+ ],
+ "cond-bmw-3-series": [
+  [
+   "Vehicle",
+   "BMW 3 Series · Sedan · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-bmw-5-series": [
+  [
+   "Vehicle",
+   "BMW 5 Series · Sedan · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-bmw-5-series": [
+  [
+   "Vehicle",
+   "BMW 5 Series · Sedan · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-bmw-5-series": [
+  [
+   "Vehicle",
+   "BMW 5 Series · Sedan · 2005–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-bmw-x5": [
+  [
+   "Vehicle",
+   "BMW X5 · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-bmw-x5": [
+  [
+   "Vehicle",
+   "BMW X5 · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   "64529122618"
+  ]
+ ],
+ "cond-bmw-x5": [
+  [
+   "Vehicle",
+   "BMW X5 · SUV · 2007–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mercedes-benz-c-class": [
+  [
+   "Vehicle",
+   "Mercedes-Benz C-Class · Sedan · 2008–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-mercedes-benz-c-class": [
+  [
+   "Vehicle",
+   "Mercedes-Benz C-Class · Sedan · 2008–2024"
+  ],
+  [
+   "OE",
+   "A0012302811 / 0008306700"
+  ]
+ ],
+ "cond-mercedes-benz-c-class": [
+  [
+   "Vehicle",
+   "Mercedes-Benz C-Class · Sedan · 2008–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mercedes-benz-e-class": [
+  [
+   "Vehicle",
+   "Mercedes-Benz E-Class · Sedan · 2010–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-mercedes-benz-e-class": [
+  [
+   "Vehicle",
+   "Mercedes-Benz E-Class · Sedan · 2010–2023"
+  ],
+  [
+   "OE",
+   "A0012302811 / 0008306700"
+  ]
+ ],
+ "cond-mercedes-benz-e-class": [
+  [
+   "Vehicle",
+   "Mercedes-Benz E-Class · Sedan · 2010–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mercedes-benz-gle": [
+  [
+   "Vehicle",
+   "Mercedes-Benz GLE · SUV · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-mercedes-benz-gle": [
+  [
+   "Vehicle",
+   "Mercedes-Benz GLE · SUV · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-mercedes-benz-gle": [
+  [
+   "Vehicle",
+   "Mercedes-Benz GLE · SUV · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mg-mg5": [
+  [
+   "Vehicle",
+   "MG MG5 · Sedan · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-mg-mg5": [
+  [
+   "Vehicle",
+   "MG MG5 · Sedan · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-mg-mg5": [
+  [
+   "Vehicle",
+   "MG MG5 · Sedan · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mg-mg-gt": [
+  [
+   "Vehicle",
+   "MG MG GT · Sedan · 2015–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-mg-mg-gt": [
+  [
+   "Vehicle",
+   "MG MG GT · Sedan · 2015–2023"
+  ],
+  [
+   "OE",
+   "10265928"
+  ]
+ ],
+ "cond-mg-mg-gt": [
+  [
+   "Vehicle",
+   "MG MG GT · Sedan · 2015–2023"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-mg-zs": [
+  [
+   "Vehicle",
+   "MG ZS · SUV · 2017–2024"
+  ],
+  [
+   "OE",
+   "10296582 / 10923088"
+  ]
+ ],
+ "comp-mg-zs": [
+  [
+   "Vehicle",
+   "MG ZS · SUV · 2017–2024"
+  ],
+  [
+   "OE",
+   "10086970 / 10230475"
+  ]
+ ],
+ "cond-mg-zs": [
+  [
+   "Vehicle",
+   "MG ZS · SUV · 2017–2024"
+  ],
+  [
+   "OE",
+   "10245766 / 10248490"
+  ]
+ ],
+ "ev-jetour-t2": [
+  [
+   "Vehicle",
+   "Jetour T2 · SUV · 2023–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-jetour-t2": [
+  [
+   "Vehicle",
+   "Jetour T2 · SUV · 2023–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-jetour-t2": [
+  [
+   "Vehicle",
+   "Jetour T2 · SUV · 2023–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-jetour-x70": [
+  [
+   "Vehicle",
+   "Jetour X70 · SUV · 2018–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-jetour-x70": [
+  [
+   "Vehicle",
+   "Jetour X70 · SUV · 2018–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-jetour-x70": [
+  [
+   "Vehicle",
+   "Jetour X70 · SUV · 2018–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-jetour-dashing": [
+  [
+   "Vehicle",
+   "Jetour Dashing · SUV · 2022–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-jetour-dashing": [
+  [
+   "Vehicle",
+   "Jetour Dashing · SUV · 2022–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-jetour-dashing": [
+  [
+   "Vehicle",
+   "Jetour Dashing · SUV · 2022–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-geely-emgrand": [
+  [
+   "Vehicle",
+   "Geely Emgrand · Sedan · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-geely-emgrand": [
+  [
+   "Vehicle",
+   "Geely Emgrand · Sedan · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-geely-emgrand": [
+  [
+   "Vehicle",
+   "Geely Emgrand · Sedan · 2012–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-geely-coolray": [
+  [
+   "Vehicle",
+   "Geely Coolray · SUV · 2019–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-geely-coolray": [
+  [
+   "Vehicle",
+   "Geely Coolray · SUV · 2019–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-geely-coolray": [
+  [
+   "Vehicle",
+   "Geely Coolray · SUV · 2019–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-geely-monjaro": [
+  [
+   "Vehicle",
+   "Geely Monjaro · SUV · 2021–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-geely-monjaro": [
+  [
+   "Vehicle",
+   "Geely Monjaro · SUV · 2021–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-geely-monjaro": [
+  [
+   "Vehicle",
+   "Geely Monjaro · SUV · 2021–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-byd-atto-3": [
+  [
+   "Vehicle",
+   "BYD Atto 3 · SUV · 2022–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-byd-atto-3": [
+  [
+   "Vehicle",
+   "BYD Atto 3 · SUV · 2022–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-byd-atto-3": [
+  [
+   "Vehicle",
+   "BYD Atto 3 · SUV · 2022–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-byd-seal": [
+  [
+   "Vehicle",
+   "BYD Seal · Sedan · 2022–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-byd-seal": [
+  [
+   "Vehicle",
+   "BYD Seal · Sedan · 2022–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-byd-seal": [
+  [
+   "Vehicle",
+   "BYD Seal · Sedan · 2022–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "ev-byd-han": [
+  [
+   "Vehicle",
+   "BYD Han · Sedan · 2020–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "comp-byd-han": [
+  [
+   "Vehicle",
+   "BYD Han · Sedan · 2020–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ],
+ "cond-byd-han": [
+  [
+   "Vehicle",
+   "BYD Han · Sedan · 2020–2024"
+  ],
+  [
+   "OE",
+   ""
+  ]
+ ]
+}
