@@ -11,3 +11,4 @@ content/
 build_blog.py
 publish_blog.py
 README.md
+OPERATIONS_PLAN.md
