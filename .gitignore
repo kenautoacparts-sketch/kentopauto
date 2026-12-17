@@ -15,3 +15,4 @@ venv/
 # keep generated blog/site files in git (they are served by Pages).
 # these are local preview/screenshot artefacts only
 build/_shot_*.png
+build/_live_*.png
