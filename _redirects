@@ -1,0 +1,2 @@
+# apex -> www (canonical host is www.kentopauto.com)
+https://kentopauto.com/* https://www.kentopauto.com/:splat 301

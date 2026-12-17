@@ -1,0 +1,13 @@
+# files not served by Cloudflare Pages (repo-only docs / tooling / vcs)
+.git
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+DEPLOYMENT_GUIDE.md
+SEO_GEO_CHECKLIST.md
+build/
+content/
+build_blog.py
+publish_blog.py
+README.md
