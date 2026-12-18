@@ -87,7 +87,13 @@
 
   /* ---------------------------------------------- 3. scroll spy */
   var sections = navLinks
-    .map(function (l) { return document.querySelector(l.getAttribute('href')); })
+    .map(function (l) {
+      var href = l.getAttribute('href') || '';
+      /* only in-page anchors are valid CSS selectors; "/blog/" would throw
+         and abort the rest of this script (tabs, modal, form) */
+      if (href.charAt(0) !== '#' || href.length < 2) return null;
+      try { return document.querySelector(href); } catch (e) { return null; }
+    })
     .filter(Boolean);
 
   function setActive(id) {
@@ -380,7 +386,7 @@
   /* 产品卡弹窗总开关（Ken 2026-12-08：暂时关闭）。
      改回 true 即恢复弹窗，其余代码原样保留。
      关闭时卡片不再显示手型光标与「View specs」浮层，标题链接照常进型号页。 */
-  var PMODAL_ENABLED = false;
+  var PMODAL_ENABLED = true;
   if (!PMODAL_ENABLED) document.body.classList.add('no-pmodal');
   var pmodal = PMODAL_ENABLED ? document.getElementById('productModal') : null;
 
