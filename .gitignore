@@ -16,3 +16,4 @@ venv/
 # these are local preview/screenshot artefacts only
 build/_shot_*.png
 build/_live_*.png
+build/edgeprof*/
