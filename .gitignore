@@ -17,3 +17,4 @@ venv/
 build/_shot_*.png
 build/_live_*.png
 build/edgeprof*/
+build/edgeprof*/
