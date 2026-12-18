@@ -1,0 +1,7 @@
+# Always revalidate scripts and styles so a fix goes live immediately
+# (Pages defaults to a 4-hour browser cache for /assets, which hid a JS fix).
+/assets/js/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/css/*
+  Cache-Control: public, max-age=0, must-revalidate
