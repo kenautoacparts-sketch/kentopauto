@@ -7,9 +7,13 @@ URL = sys.argv[1] if len(sys.argv) > 1 else "https://www.kentopauto.com/"
 
 prof = os.path.abspath("build/edgeprof_diag")
 os.makedirs(prof, exist_ok=True)
-proc = subprocess.Popen([EXE, f"--remote-debugging-port={PORT}", f"--user-data-dir={prof}",
-                         "--headless=new", "--disable-gpu", "--hide-scrollbars",
-                         "--window-size=1400,1000", "about:blank"],
+_args = [EXE, f"--remote-debugging-port={PORT}", f"--user-data-dir={prof}"]
+_proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
+if URL.startswith("https") and _proxy and not _proxy.startswith("http://127.0.0.1"):
+    _args.append("--proxy-server=" + _proxy)
+proc = subprocess.Popen(_args + [
+                        "--headless=new", "--disable-gpu", "--hide-scrollbars",
+                        "--window-size=1400,1000", "about:blank"],
                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 time.sleep(3)
 
@@ -55,6 +59,8 @@ def recv():
     return json.loads(d)
 
 
+EVENTS = []
+
 def call(method, params=None):
     mid[0] += 1
     send({"id": mid[0], "method": method, "params": params or {}})
@@ -62,6 +68,8 @@ def call(method, params=None):
         msg = recv()
         if msg and msg.get("id") == mid[0]:
             return msg
+        if msg and msg.get("method"):
+            EVENTS.append(msg)
 
 
 def ev(expr):
@@ -69,12 +77,16 @@ def ev(expr):
     return r["result"]["result"].get("value")
 
 
-call("Page.enable"); call("Runtime.enable")
+call("Page.enable"); call("Runtime.enable"); call("Network.enable")
 call("Page.addScriptToEvaluateOnNewDocument", {"source":
       "window.__errs=[];addEventListener('error',function(e){window.__errs.push(String(e.message||'err'))});"
       "addEventListener('unhandledrejection',function(e){window.__errs.push('rej:'+String(e.reason).slice(0,160))});"})
 call("Page.navigate", {"url": URL})
-time.sleep(9)
+for _ in range(30):
+    time.sleep(1)
+    if ev("document.title && document.readyState === 'complete'"):
+        break
+print("readyState:", ev("document.readyStateÂ") if False else ev("document.readyState"))
 
 print("URL:", URL)
 print("title:", ev("document.title"))
@@ -117,5 +129,12 @@ ev("""(function(){
 time.sleep(2)
 print("success visible:", ev("(function(){var s=document.getElementById('formSuccess'); return s? !s.hidden : 'missing'})()"))
 print("url now:", ev("location.href.split('#')[0]"))
+print("api responses:", [(e["params"]["response"]["url"].split("/api")[1], e["params"]["response"]["status"]) for e in EVENTS
+      if e.get("method") == "Network.responseReceived"
+      and "/api/" in e.get("params", {}).get("response", {}).get("url", "")])
+print("api requests:", [e["params"]["request"]["url"] for e in EVENTS
+      if e.get("method") == "Network.requestWillBeSent"
+      and "/api/" in e.get("params", {}).get("request", {}).get("url", "")]
+)
 
 sock.close(); proc.terminate()

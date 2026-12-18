@@ -1,0 +1,24 @@
+{"logTime": "1218/002614", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-12-18T00:26:14.191Z"}}
+{"logTime": "1218/002614", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Migrate_FeatureCheck","source":"Workspace Migration","timestamp":"2026-12-18T00:26:14.191Z"}}
+{"logTime": "1218/002614", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Spaceworks not enabled, ineligible for migration","source":"Workspace Migration","timestamp":"2026-12-18T00:26:14.191Z"}}
+{"logTime": "1218/002614", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: ~MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-12-18T00:26:14.191Z"}}
+{"logTime": "1218/002650", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-12-18T00:26:50.029Z"}}
+{"logTime": "1218/002650", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Migrate_FeatureCheck","source":"Workspace Migration","timestamp":"2026-12-18T00:26:50.029Z"}}
+{"logTime": "1218/002650", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Spaceworks not enabled, ineligible for migration","source":"Workspace Migration","timestamp":"2026-12-18T00:26:50.029Z"}}
+{"logTime": "1218/002650", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: ~MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-12-18T00:26:50.029Z"}}
+{"logTime": "1218/002712", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-12-18T00:27:12.425Z"}}
+{"logTime": "1218/002712", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Migrate_FeatureCheck","source":"Workspace Migration","timestamp":"2026-12-18T00:27:12.425Z"}}
+{"logTime": "1218/002712", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Spaceworks not enabled, ineligible for migration","source":"Workspace Migration","timestamp":"2026-12-18T00:27:12.425Z"}}
+{"logTime": "1218/002712", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: ~MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-12-18T00:27:12.425Z"}}
+{"logTime": "1218/002802", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-12-18T00:28:02.193Z"}}
+{"logTime": "1218/002802", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Migrate_FeatureCheck","source":"Workspace Migration","timestamp":"2026-12-18T00:28:02.193Z"}}
+{"logTime": "1218/002802", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Spaceworks not enabled, ineligible for migration","source":"Workspace Migration","timestamp":"2026-12-18T00:28:02.193Z"}}
+{"logTime": "1218/002802", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: ~MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-12-18T00:28:02.193Z"}}
+{"logTime": "1218/002827", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-12-18T00:28:27.672Z"}}
+{"logTime": "1218/002827", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Migrate_FeatureCheck","source":"Workspace Migration","timestamp":"2026-12-18T00:28:27.673Z"}}
+{"logTime": "1218/002827", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Spaceworks not enabled, ineligible for migration","source":"Workspace Migration","timestamp":"2026-12-18T00:28:27.673Z"}}
+{"logTime": "1218/002827", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: ~MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-12-18T00:28:27.673Z"}}
+{"logTime": "1218/002852", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-12-18T00:28:52.968Z"}}
+{"logTime": "1218/002852", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Migrate_FeatureCheck","source":"Workspace Migration","timestamp":"2026-12-18T00:28:52.968Z"}}
+{"logTime": "1218/002852", {"lineNo":0,"logLevel":2,"message":"Migrate_FeatureCheck: Spaceworks not enabled, ineligible for migration","source":"Workspace Migration","timestamp":"2026-12-18T00:28:52.968Z"}}
+{"logTime": "1218/002852", {"lineNo":0,"logLevel":2,"message":"MaybeOrchestrateMigration: ~MaybeOrchestrateMigration","source":"Workspace Migration","timestamp":"2026-12-18T00:28:52.968Z"}}
