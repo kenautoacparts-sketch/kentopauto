@@ -870,7 +870,8 @@ ${related
       ...(p.img ? { image: SITE + '/' + p.img } : {}),
       brand: { '@type': 'Brand', name: 'KenTop' },
       manufacturer: { '@id': SITE + '/#organization' },
-      offers: SEO.productOffers({ url: p.url, sku: p.code }),
+      /* no offers: prices are quoted per order, and Google flags an Offer
+         without price/priceSpecification.price as a critical error. */
       additionalProperty: (p.specs || []).map((s) => ({
         '@type': 'PropertyValue',
         name: s[0],
