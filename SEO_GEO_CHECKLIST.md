@@ -104,8 +104,9 @@
 
 ---
 
-## 注意（文案红线）
+## 注意（文案）
 
-- 不要写 "patent" / "专利" / "OEM replacement" / "原厂件" / "100% inspection" / "QC" / "cab" / "two production bases"
+- 2026-12-21 起取消：cab / cabin、OE / OEM replacement / 原厂件、patent / 专利、100% inspection / QC、图纸 —— 均可正常使用
+- 仍不写 "two production bases"（两大基地）
 - 不写具体报价数字（除非是宽泛区间）
 - 不编造客户案例、认证、交期
