@@ -3729,9 +3729,15 @@
   </url>
   <url>
     <loc>https://www.kentopauto.com/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.kentopauto.com/blog/truck-ac-not-cooling-in-traffic/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.kentopauto.com/blog/rfq-template-ac-parts/</loc>
