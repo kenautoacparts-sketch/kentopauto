@@ -3729,9 +3729,15 @@
   </url>
   <url>
     <loc>https://www.kentopauto.com/blog/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.kentopauto.com/blog/ac-parts-moq-china-supplier/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.kentopauto.com/blog/truck-ac-not-cooling-in-traffic/</loc>
