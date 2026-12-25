@@ -222,7 +222,7 @@ ${SEO.ogImageTags(ogImage, relImage, alt)}
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${ogImage}">
 <meta name="twitter:image:alt" content="${alt}">
-<link rel="icon" href="/assets/img/kentop-logo-square.png" type="image/png">
+<link rel="icon" href="/assets/img/kentop-favicon.png" type="image/png">
 ${FONT_LINK}
 <link rel="stylesheet" href="/assets/css/style.css">
 <link rel="stylesheet" href="/assets/css/inner.css">
