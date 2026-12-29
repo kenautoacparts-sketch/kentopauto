@@ -154,7 +154,7 @@ def head_html(*, title, desc, canonical, og_type="article", image=OG_DEFAULT,
             f'<meta property="article:modified_time" content="{esc(modified)}">')
     if extra_ld:
         parts.append(extra_ld)
-    parts += ['</head>', '<body>', '<a class="skip-link" href="#main">Skip to content</a>', '', '<main id="main">']
+    parts += ['</head>', '<body>', '<a class="skip-link" href="#main">Skip to content</a>', '', HEADER_HTML, '', '<main id="main">']
     return "\n".join(parts)
 
 
@@ -176,8 +176,27 @@ def cta_band(heading, text, wa_href, label):
 </div>'''
 
 
+def _site_header() -> str:
+    """Pull the homepage header (logo + nav) into blog pages so readers can go back to the main site."""
+    hp = (ROOT / "index.html").read_text(encoding="utf-8")
+    m = re.search(r'<header[^>]*class="site-header"[^>]*>.*?</header>\s*<div[^>]*class="nav-backdrop"[^>]*></div>', hp, re.S)
+    if not m:
+        return ""
+    h = m.group(0)
+    h = re.sub(r'\s*data-page-node-id="[^"]*"', '', h)
+    h = re.sub(r'(src|href)="assets/', r'\1="/assets/', h)
+    h = h.replace('href="#home"', 'href="/"')
+    h = re.sub(r'href="#(?!home)', 'href="/#', h)
+    h = h.replace('class="nav-link is-active" href="/"', 'class="nav-link" href="/"')
+    h = h.replace('class="nav-link" href="/blog/"', 'class="nav-link is-active" href="/blog/"')
+    return h
+
+
+HEADER_HTML = _site_header()
+
+
 def header_block(bc_label=None):
-    return ''
+    return HEADER_HTML
 
 
 # ----------------------------------------------------------------- post pages

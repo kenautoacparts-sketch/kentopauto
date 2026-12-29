@@ -255,3 +255,11 @@
 @media (max-width:1180px){.mi-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:820px){.mi-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px}}
 @media (max-width:480px){.mi-grid{grid-template-columns:1fr}}
+
+/* Header state used by inner.js (blog / inner pages) */
+.site-header.is-scrolled{
+  height:66px;
+  background:rgba(8,24,44,.96);
+  backdrop-filter:blur(12px) saturate(140%);
+  box-shadow:0 1px 0 rgba(255,255,255,.07), 0 14px 30px -22px rgba(0,0,0,.9);
+}
